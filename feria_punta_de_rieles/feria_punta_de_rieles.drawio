@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
-  <diagram name="Página-1" id="lZ34erQSnqOs-RQBdjsO">
-    <mxGraphModel dx="2604" dy="1586" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4681" pageHeight="3300" background="light-dark(#F4F6F9,#121212)" math="0" shadow="0">
+  <diagram name="feria de punta de rieles " id="lZ34erQSnqOs-RQBdjsO">
+    <mxGraphModel dx="2209" dy="1345" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4681" pageHeight="3300" background="light-dark(#F4F6F9,#121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -36,7 +36,7 @@
         <mxCell id="3RfYsBN4Cz8zsvLdEHz3-14" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font&gt;&lt;b&gt;¿Qué documentación se le solicita?&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="118" width="374" x="1983" y="581" as="geometry" />
         </mxCell>
-        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Se presenta el ciudadano&lt;/b&gt; &lt;b&gt;a solicitar la inscripción&lt;/b&gt; para participar como vendedor/ra en la&lt;b&gt; feria de fin de año en Punta de Rieles&lt;/b&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Se presenta el ciudadano titular del puesto&lt;/b&gt;&amp;nbsp;&lt;b&gt;a solicitar la inscripción&lt;/b&gt; para participar como vendedor/ra en la&lt;b&gt; feria de fin de año en Punta de Rieles&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="121.25" width="470" x="1380" y="578.75" as="geometry" />
         </mxCell>
         <mxCell id="3RfYsBN4Cz8zsvLdEHz3-27" edge="1" parent="1" source="3RfYsBN4Cz8zsvLdEHz3-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;shape=taperedArrow;strokeWidth=3;" target="3RfYsBN4Cz8zsvLdEHz3-24">
@@ -44,7 +44,7 @@
             <mxPoint x="3091.7682989999994" y="639.3699999999999" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;- Cédula de identidad&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;(del titular del puesto y en caso de corresponder de la persona acompañante)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;- Cédula de identidad vigente&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;(del titular del puesto y en caso de corresponder de la persona acompañante)&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="121.25" width="470" x="2501" y="579.38" as="geometry" />
         </mxCell>
         <mxCell id="3RfYsBN4Cz8zsvLdEHz3-45" edge="1" parent="1" source="3RfYsBN4Cz8zsvLdEHz3-24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;shape=taperedArrow;strokeWidth=3;curved=0;" target="3RfYsBN4Cz8zsvLdEHz3-37">
@@ -75,7 +75,7 @@
             <mxPoint x="2371" y="1069.2500000000002" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;verticalAlign=top;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Una vez en el formulario:&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;1) &lt;b&gt;Renombrar el formulario&lt;/b&gt; (cliquear en la barra de superior izquierda) &lt;b&gt;con número de CI y puesto&lt;/b&gt; (mismo del año anterior)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;i&gt;&lt;u&gt;ejemplo:&lt;/u&gt;&lt;/i&gt; &lt;i&gt;123456-7 puesto 99&lt;/i&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;i&gt;&lt;br&gt;&lt;/i&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;i&gt;2)&lt;/i&gt;&lt;b&gt;Completar los datos&lt;/b&gt; del permisario o solicitante&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;3)&lt;b&gt; Imprimir el formulario&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;4) &lt;b&gt;Firmar y hacer firmar por el solicitante&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;verticalAlign=top;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Una vez en el formulario:&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;1) &lt;b&gt;Renombrar el formulario&lt;/b&gt; (cliquear en la barra de superior izquierda) &lt;b&gt;con número de CI y puesto&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;i&gt;&lt;u&gt;ejemplo:&lt;/u&gt;&lt;/i&gt; &lt;i&gt;123456-7 puesto 99&lt;/i&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;i&gt;&lt;br&gt;&lt;/i&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;i&gt;2)&lt;/i&gt;&lt;b&gt;Completar los datos&lt;/b&gt; del permisario o solicitante&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;3)&lt;b&gt; Imprimir el formulario&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;4) &lt;b&gt;Firmar y hacer firmar por el solicitante&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="377" width="539" x="1696.5" y="880.75" as="geometry" />
         </mxCell>
         <mxCell id="WsK8KAIB76FGmsPzAa7z-14" edge="1" parent="1" source="WsK8KAIB76FGmsPzAa7z-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=taperedArrow;strokeWidth=3;fillColor=#60a917;strokeColor=#2D7600;" target="WsK8KAIB76FGmsPzAa7z-9">
@@ -111,8 +111,16 @@
             <mxGeometry height="36" width="317" x="3197" y="1089.5" as="geometry" />
           </mxCell>
         </UserObject>
-        <mxCell id="WsK8KAIB76FGmsPzAa7z-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="242.81" width="470" x="1567" y="1529" as="geometry" />
+        <UserObject label="" id="WsK8KAIB76FGmsPzAa7z-15">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;" vertex="1">
+            <mxGeometry height="242.81" width="470" x="1567" y="1529" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="WsK8KAIB76FGmsPzAa7z-18" edge="1" parent="1" source="WsK8KAIB76FGmsPzAa7z-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3RfYsBN4Cz8zsvLdEHz3-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WsK8KAIB76FGmsPzAa7z-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;RECORDAR VER LA LISTA DEL AÑO ANTEIOR PARA VERIFICAR QUE ESTE CIUDADANO SI SE PRESENTO EL AÑO PASADO&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="91" width="775" x="1190" y="1347" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
