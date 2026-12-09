@@ -1,0 +1,79 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="lZ34erQSnqOs-RQBdjsO">
+    <mxGraphModel dx="1823" dy="1110" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4681" pageHeight="3300" background="light-dark(#F4F6F9,#121212)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-1" parent="1" style="verticalLabelPosition=bottom;verticalAlign=middle;html=1;shape=mxgraph.basic.patternFillRect;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#EDF2F7;strokeWidth=0;dashed=1;dashPattern=1 4;rounded=1;align=center;fontFamily=Helvetica;fontSize=12;fontColor=#2D3748;" value="" vertex="1">
+          <mxGeometry height="140" width="4616" x="33" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-2" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.patternFillRect;fillStyle=auto;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#E0E5EB;strokeWidth=0;strokeColor=default;opacity=50;fontColor=#ffffff;shadow=0;comic=0;align=center;fontFamily=Helvetica;fontSize=12;gradientColor=none;" value="" vertex="1">
+          <mxGeometry height="91" width="4616" x="33" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;i&gt;Flujograma:&lt;/i&gt;&lt;/font&gt;&amp;nbsp;" vertex="1">
+          <mxGeometry height="45" width="280" x="608" y="219" as="geometry" />
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 40px;&quot;&gt;&lt;b&gt;FERIA DE PUNTA DE RIELES&amp;nbsp;&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="73" width="1487" x="1597" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-8" edge="1" parent="1" source="3RfYsBN4Cz8zsvLdEHz3-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;shape=taperedArrow;strokeWidth=3;" target="3RfYsBN4Cz8zsvLdEHz3-15">
+          <mxGeometry relative="1" x="-0.3055" as="geometry">
+            <mxPoint x="1396" y="640.0999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=3;shadow=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 25px;&quot;&gt;INICIO&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="140" width="140" x="1107" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-11" edge="1" parent="1" source="3RfYsBN4Cz8zsvLdEHz3-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;shape=taperedArrow;strokeWidth=3;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="3RfYsBN4Cz8zsvLdEHz3-14">
+          <mxGeometry relative="1" x="0.3801" as="geometry">
+            <mxPoint x="2048" y="640.0050000000001" as="sourcePoint" />
+            <mxPoint x="2204.0093406593405" y="640.0050000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-19" edge="1" parent="1" source="3RfYsBN4Cz8zsvLdEHz3-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;shape=taperedArrow;strokeWidth=3;" target="3RfYsBN4Cz8zsvLdEHz3-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-14" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font&gt;&lt;b&gt;¿Qué documentación se le solicita?&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="118" width="374" x="1983" y="581" as="geometry" />
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Se presenta el ciudadano&lt;/b&gt; &lt;b&gt;a solicitar la inscripción&lt;/b&gt; para participar como vendedor/ra en la&lt;b&gt; feria de fin de año en Punta de Rieles&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="121.25" width="470" x="1380" y="578.75" as="geometry" />
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-27" edge="1" parent="1" source="3RfYsBN4Cz8zsvLdEHz3-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;shape=taperedArrow;strokeWidth=3;" target="3RfYsBN4Cz8zsvLdEHz3-24">
+          <mxGeometry relative="1" x="-0.437" as="geometry">
+            <mxPoint x="3091.7682989999994" y="639.3699999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;- Cédula de identidad&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;(del titular del puesto y en caso de corresponder de la persona acompañante)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="121.25" width="470" x="2501" y="579.38" as="geometry" />
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-45" edge="1" parent="1" source="3RfYsBN4Cz8zsvLdEHz3-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;shape=taperedArrow;strokeWidth=3;" target="3RfYsBN4Cz8zsvLdEHz3-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-24" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;verticalAlign=top;" value="&lt;font&gt;&lt;b&gt;INGRESAR AL DRIVE&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font&gt;&lt;b&gt;INSTITUCIONAL&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="73" width="411" x="3119" y="603.51" as="geometry" />
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-32" parent="1" style="verticalLabelPosition=bottom;verticalAlign=middle;html=1;shape=mxgraph.basic.patternFillRect;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#EDF2F7;strokeWidth=0;dashed=1;dashPattern=1 4;rounded=1;align=center;fontFamily=Helvetica;fontSize=12;fontColor=#2D3748;" value="" vertex="1">
+          <mxGeometry height="158" width="4616" x="33" y="291" as="geometry" />
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;i&gt;&lt;b&gt;Las inscripciones&lt;/b&gt; &lt;b&gt;se realizan en dos semanas&lt;/b&gt; con anterioridad al comienzo de la feria.&amp;nbsp;&lt;/i&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;LA PRIMERA SEMANA&lt;/b&gt;, se habilita la inscripción para aquellos que ya participaron en ediciones pasadas (permisarios/as antiguos/as).&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&amp;nbsp;&lt;b&gt;LA SEGUNDA SEMANA&lt;/b&gt;, si quedan lugares disponibles se habilitarán inscripciones para nuevos/as permisarios/as&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="91" width="3836.5" x="448.5" y="317.5" as="geometry" />
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-43" edge="1" parent="1" source="3RfYsBN4Cz8zsvLdEHz3-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=3;shape=taperedArrow;" target="3RfYsBN4Cz8zsvLdEHz3-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;verticalAlign=top;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;1) Ingresar en la carpeta &quot;Inscriptos&quot;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;2) Cliquear &quot;botón derecho/ documento de google/ a partir de una planilla&quot;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;3) Cliquear en &quot;Crear y compartir&quot;, esto nos llevará a la carpeta de &quot;Galeria de Plantillas&quot;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;4) Seleccionar &quot;FORMULARIO - FERIA DE PUNTA DE RIELES 2026 EDITABLE&quot;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;(esto generará un formulario en blanco en la carpeta &quot;inscriptos&quot;)&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="377" width="547.5" x="888" y="937" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;u&gt;&lt;font style=&quot;font-size: 25px;&quot;&gt;Link a la carpeta en drive&lt;/font&gt;&lt;/u&gt;" link="https://drive.google.com/drive/folders/1tbPxMLTZ3MC0ZfYp0qukzl2LSc7QJwyM?usp=sharing" id="3RfYsBN4Cz8zsvLdEHz3-40">
+          <mxCell parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#9673a6;fillColor=#e1d5e7;align=center;verticalAlign=middle;rounded=0;" vertex="1">
+            <mxGeometry height="36" width="317" x="1002.5" y="981.5" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="3RfYsBN4Cz8zsvLdEHz3-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;verticalAlign=top;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;Una vez en el formulario:&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;1) Renombrar el formulario (cliquear en la barra de superior izquierda) con número de CI y puesto (mismo del año anterior)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;i&gt;&lt;u&gt;ejemplo:&lt;/u&gt;&lt;/i&gt; &lt;i&gt;123456-7 puesto 99&lt;/i&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;i&gt;&lt;br&gt;&lt;/i&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;i&gt;2)&lt;/i&gt;Completar los datos del permisario o solicitante&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;3) Imprimir el formulario&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;4) Firmar y hacer firmar por el solicitante&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="377" width="539" x="1593.5" y="937.01" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
