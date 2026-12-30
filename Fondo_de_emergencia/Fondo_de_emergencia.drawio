@@ -1,301 +1,301 @@
 <mxfile host="app.diagrams.net">
-  <diagram name="Fondo Habitacional " id="xXnPt02wDPKukRCvJTW4">
-    <mxGraphModel dx="-7" dy="2642" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4681" pageHeight="3300" background="light-dark(#F4F6F9,#121212)" math="0" shadow="0">
+  <diagram name="Fondo Habitacional " id="KwXPz6zxWTlRoBjBaPwb">
+    <mxGraphModel dx="3697" dy="4933" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4681" pageHeight="3300" background="light-dark(#F4F6F9,#121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-1" parent="1" style="verticalLabelPosition=bottom;verticalAlign=middle;html=1;shape=mxgraph.basic.patternFillRect;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#EDF2F7;strokeWidth=0;dashed=1;dashPattern=1 4;rounded=1;align=center;fontFamily=Helvetica;fontSize=12;fontColor=#2D3748;" value="" vertex="1">
-          <mxGeometry height="120" width="4643" x="4698" y="148" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-1" parent="1" style="verticalLabelPosition=bottom;verticalAlign=middle;html=1;shape=mxgraph.basic.patternFillRect;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#EDF2F7;strokeWidth=0;dashed=1;dashPattern=1 4;rounded=1;align=center;fontFamily=Helvetica;fontSize=12;fontColor=#2D3748;" value="" vertex="1">
+          <mxGeometry height="120" width="4643" x="4716" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-2" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.patternFillRect;fillStyle=auto;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#E0E5EB;strokeWidth=0;strokeColor=default;opacity=50;fontColor=#ffffff;shadow=0;comic=0;align=center;fontFamily=Helvetica;fontSize=12;gradientColor=none;" value="" vertex="1">
-          <mxGeometry height="80" width="4646" x="4698" y="264" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-2" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.patternFillRect;fillStyle=auto;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#E0E5EB;strokeWidth=0;strokeColor=default;opacity=50;fontColor=#ffffff;shadow=0;comic=0;align=center;fontFamily=Helvetica;fontSize=12;gradientColor=none;" value="" vertex="1">
+          <mxGeometry height="80" width="4646" x="4716" y="156" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;i&gt;Flujograma:&amp;nbsp;&lt;/i&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="44" width="305" x="5083" y="282" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;i&gt;Flujograma:&amp;nbsp;&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="44" width="305" x="5101" y="174" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;FONDO DE EMERGENCIA POR SINIESTRO&lt;/font&gt;" vertex="1">
-          <mxGeometry height="49" width="660" x="6777" y="283.5" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;FONDO DE EMERGENCIA POR SINIESTRO&lt;/font&gt;" vertex="1">
+          <mxGeometry height="49" width="660" x="6795" y="175.5" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-5" parent="1" style="verticalLabelPosition=bottom;verticalAlign=middle;html=1;shape=mxgraph.basic.patternFillRect;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#EDF2F7;strokeWidth=0;dashed=1;dashPattern=1 4;rounded=1;align=center;fontFamily=Helvetica;fontSize=12;fontColor=#2D3748;" value="" vertex="1">
-          <mxGeometry height="120" width="4643" x="4698" y="344" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-5" parent="1" style="verticalLabelPosition=bottom;verticalAlign=middle;html=1;shape=mxgraph.basic.patternFillRect;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#EDF2F7;strokeWidth=0;dashed=1;dashPattern=1 4;rounded=1;align=center;fontFamily=Helvetica;fontSize=12;fontColor=#2D3748;" value="" vertex="1">
+          <mxGeometry height="120" width="4643" x="4716" y="236" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;i&gt;El fondo brinda soluciones materiales a familiares en situación de vulnerabilidad habitacional por siniestros ocasionados por inundaciones, incendios, voladuras de techos y otros&amp;nbsp; &amp;nbsp;&lt;/i&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="103" width="2796" x="5695" y="353" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;i&gt;El fondo brinda soluciones materiales a familiares en situación de vulnerabilidad habitacional por siniestros ocasionados por inundaciones, incendios, voladuras de techos y otros&amp;nbsp; &amp;nbsp;&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="103" width="2796" x="5713" y="245" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-7" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-10">
+        <mxCell id="1ppinTF25liXS-hAtsbo-7" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=3;shadow=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;INICIO&lt;/font&gt;" vertex="1">
-          <mxGeometry height="132" width="132" x="5089" y="620.12" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=3;shadow=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;INICIO&lt;/font&gt;" vertex="1">
+          <mxGeometry height="132" width="132" x="5107" y="512.12" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-9" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Jk77cpwlHjD9_idw4m5m-14">
+        <mxCell id="1ppinTF25liXS-hAtsbo-9" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1ppinTF25liXS-hAtsbo-14">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;El ciudadano se comunica con el CCZ&lt;/b&gt;&amp;nbsp;&amp;nbsp;&lt;b&gt;explicando la situación de riesgo&lt;/b&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="125" width="577" x="5334" y="624.37" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;El ciudadano se comunica con el CCZ&lt;/b&gt;&amp;nbsp;&amp;nbsp;&lt;b&gt;explicando la situación de riesgo&lt;/b&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="125" width="577" x="5352" y="516.37" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-11" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-16">
+        <mxCell id="1ppinTF25liXS-hAtsbo-11" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-16">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;Se &lt;b&gt;completa la planilla&lt;/b&gt; de &lt;b&gt;&quot;Fondo trazabilidad de emergencias&quot;&amp;nbsp;&lt;/b&gt;con los datos preliminares necesarios del ciudadano y del caso&amp;nbsp;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="136.75" width="577" x="6708" y="617.74" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;Se &lt;b&gt;completa la planilla&lt;/b&gt; de &lt;b&gt;&quot;Fondo trazabilidad de emergencias&quot;&amp;nbsp;&lt;/b&gt;con los datos preliminares necesarios del ciudadano y del caso&amp;nbsp;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="136.75" width="577" x="6726" y="509.74" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-13" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-12">
+        <mxCell id="1ppinTF25liXS-hAtsbo-13" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;El &lt;b&gt;área de arquitectura o social (indistintamente) se comunican con el ciudadano y visitan la vivienda&lt;/b&gt; para constatar y estudiar lo sucedido&lt;/span&gt;" vertex="1">
-          <mxGeometry height="132" width="577" x="6017" y="620.62" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;El &lt;b&gt;área de arquitectura o social (indistintamente) se comunican con el ciudadano y visitan la vivienda&lt;/b&gt; para constatar y estudiar lo sucedido&lt;/span&gt;" vertex="1">
+          <mxGeometry height="132" width="577" x="6035" y="512.62" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-15" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-18">
+        <mxCell id="1ppinTF25liXS-hAtsbo-15" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-18">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;glass=0;multiple=0;strokeWidth=2;" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;Con los datos proporcionados se crea expediente por el área administrativa&amp;nbsp;(sistema SEE) en la unidad:&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;FONDO HABITACIONAL DE EMERGENCIA - 5025&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="132" width="590" x="7423" y="620.62" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;glass=0;multiple=0;strokeWidth=2;" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;Con los datos proporcionados se crea expediente por el área administrativa&amp;nbsp;(sistema SEE) en la unidad:&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;FONDO HABITACIONAL DE EMERGENCIA - 5025&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="132" width="590" x="7441" y="512.62" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-17" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-20">
+        <mxCell id="1ppinTF25liXS-hAtsbo-17" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-20">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-18" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;b&gt;¿Cuáles son los datos a agregar en la carátula del expediente?&lt;/b&gt;" vertex="1">
-          <mxGeometry height="125" width="352" x="8131" y="624.12" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-18" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;b&gt;¿Cuáles son los datos a agregar en la carátula del expediente?&lt;/b&gt;" vertex="1">
+          <mxGeometry height="125" width="352" x="8149" y="516.12" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-19" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;entryX=0.5;entryY=0;entryDx=0;entryDy=0;curved=0;" target="Jk77cpwlHjD9_idw4m5m-22">
+        <mxCell id="1ppinTF25liXS-hAtsbo-19" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;entryX=0.5;entryY=0;entryDx=0;entryDy=0;curved=0;" target="1ppinTF25liXS-hAtsbo-22">
           <mxGeometry relative="1" x="-0.0356" as="geometry">
             <Array as="points">
-              <mxPoint x="8905.5" y="884.22" />
-              <mxPoint x="5614.5" y="884.22" />
+              <mxPoint x="8923.5" y="776.22" />
+              <mxPoint x="5632.5" y="776.22" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;u&gt;&lt;b&gt;Asunto:&lt;/b&gt; &lt;/u&gt;&quot;Emergencia por siniestro: (incendio, inundaciones, etc.). Adjuntar brevemente datos del ciudadano como del caso&quot;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;&lt;u&gt;Tipo:&lt;/u&gt; &lt;/b&gt;&quot;Fondo solidario de materiales para mejora de vivienda - solicitud de&quot;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;&lt;u&gt;Clasificación de información:&lt;/u&gt; &lt;/b&gt;Pública&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;u&gt;&lt;b&gt;Solicitud de acceso:&lt;/b&gt; &lt;/u&gt;No&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="255" width="583" x="8614" y="558.37" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;u&gt;&lt;b&gt;Asunto:&lt;/b&gt; &lt;/u&gt;&quot;Emergencia por siniestro: (incendio, inundaciones, etc.). Adjuntar brevemente datos del ciudadano como del caso&quot;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;&lt;u&gt;Tipo:&lt;/u&gt; &lt;/b&gt;&quot;Fondo solidario de materiales para mejora de vivienda - solicitud de&quot;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;&lt;u&gt;Clasificación de información:&lt;/u&gt; &lt;/b&gt;Pública&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;u&gt;&lt;b&gt;Solicitud de acceso:&lt;/b&gt; &lt;/u&gt;No&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="255" width="583" x="8632" y="450.37" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-21" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-24">
+        <mxCell id="1ppinTF25liXS-hAtsbo-21" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-24">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;Se da pase a &lt;b&gt;&quot;Despacho a decretar - 7651&quot;&lt;/b&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;Luego a las áreas de &lt;b&gt;&quot;Arquitectura y urbanismo - 5577&quot; &lt;/b&gt;y &lt;b&gt;&quot;Área Social - 5578&quot;&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&amp;nbsp;indistintamente&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
-          <mxGeometry height="122.5" width="577" x="5326" y="1049.87" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;Se da pase a &lt;b&gt;&quot;Despacho a decretar - 7651&quot;&lt;/b&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;Luego a las áreas de &lt;b&gt;&quot;Arquitectura y urbanismo - 5577&quot; &lt;/b&gt;y &lt;b&gt;&quot;Área Social - 5578&quot;&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&amp;nbsp;indistintamente&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="122.5" width="577" x="5344" y="941.8699999999999" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-23" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-26">
+        <mxCell id="1ppinTF25liXS-hAtsbo-23" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-26">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;align=center;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;L&lt;b&gt;a primer área &lt;/b&gt;que tome el expediente &lt;b&gt;adjunta su correspondiente informe y actualiza la planilla de trazabilidad&lt;/b&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Se eleva a la siguiente área&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
-          <mxGeometry height="136.75" width="580" x="6079" y="1042.62" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;align=center;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;L&lt;b&gt;a primer área &lt;/b&gt;que tome el expediente &lt;b&gt;adjunta su correspondiente informe y actualiza la planilla de trazabilidad&lt;/b&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Se eleva a la siguiente área&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="136.75" width="580" x="6097" y="934.6199999999999" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-25" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-28">
+        <mxCell id="1ppinTF25liXS-hAtsbo-25" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-28">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-26" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;fontStyle=1" value="¿Cuáles son los informes requeridos?" vertex="1">
-          <mxGeometry height="125" width="352" x="6810" y="1047.87" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-26" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;fontStyle=1" value="¿Cuáles son los informes requeridos?" vertex="1">
+          <mxGeometry height="125" width="352" x="6828" y="939.8699999999999" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-27" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-30">
+        <mxCell id="1ppinTF25liXS-hAtsbo-27" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-30">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=bottom;align=left;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Informe socio-económico &lt;/b&gt;(desde área social)&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;Constancia por siniestro, &lt;b&gt;informe de bomberos&lt;/b&gt; (desde área social)&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Planilla de materiales a entregar&lt;/b&gt; (desde área arq.)&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Memoria explicativa&lt;/b&gt; de los &lt;b&gt;materiales&lt;/b&gt; otorgados (&lt;/span&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;desde área arq.)&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Esquema de propuesta&lt;/b&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;(&lt;/span&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;desde área arq.)&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="218" width="813" x="7302" y="1002.12" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=bottom;align=left;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Informe socio-económico &lt;/b&gt;(desde área social)&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;Constancia por siniestro, &lt;b&gt;informe de bomberos&lt;/b&gt; (desde área social)&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Planilla de materiales a entregar&lt;/b&gt; (desde área arq.)&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Memoria explicativa&lt;/b&gt; de los &lt;b&gt;materiales&lt;/b&gt; otorgados (&lt;/span&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;desde área arq.)&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Esquema de propuesta&lt;/b&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;(&lt;/span&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;desde área arq.)&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="218" width="813" x="7320" y="894.1199999999999" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-29" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-30" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;curved=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endWidth=0;" target="Jk77cpwlHjD9_idw4m5m-76">
+        <mxCell id="1ppinTF25liXS-hAtsbo-29" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-30" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;curved=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endWidth=0;" target="1ppinTF25liXS-hAtsbo-76">
           <mxGeometry relative="1" x="-0.0021" as="geometry">
             <Array as="points">
-              <mxPoint x="8679.8" y="1275.1" />
-              <mxPoint x="5635" y="1275.1" />
+              <mxPoint x="8697.8" y="1167.1" />
+              <mxPoint x="5653" y="1167.1" />
             </Array>
-            <mxPoint x="5622.5" y="1427.6199999999994" as="targetPoint" />
+            <mxPoint x="5640.5" y="1319.6199999999994" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;Se eleva al equipo de conducción &lt;b&gt;(Dirección - 9680) para la autorización.&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;De autorizarse se da pase a &quot;Despacho trámite - 1251&quot;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
-          <mxGeometry height="218" width="848.5" x="8255.5" y="1002.12" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;Se eleva al equipo de conducción &lt;b&gt;(Dirección - 9680) para la autorización.&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;De autorizarse se da pase a &quot;Despacho trámite - 1251&quot;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="218" width="848.5" x="8273.5" y="894.1199999999999" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-31" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-76" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;entryX=0.005;entryY=0.428;entryDx=0;entryDy=0;" target="Jk77cpwlHjD9_idw4m5m-77">
+        <mxCell id="1ppinTF25liXS-hAtsbo-31" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-76" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;entryX=0.005;entryY=0.428;entryDx=0;entryDy=0;" target="1ppinTF25liXS-hAtsbo-77">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="5966.5" y="1554.81" as="sourcePoint" />
-            <mxPoint x="6128" y="1554.81" as="targetPoint" />
+            <mxPoint x="5984.5" y="1446.81" as="sourcePoint" />
+            <mxPoint x="6146" y="1446.81" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-32" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-37">
+        <mxCell id="1ppinTF25liXS-hAtsbo-32" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-37">
           <mxGeometry relative="1" x="0.0795" as="geometry">
-            <mxPoint x="6762.5" y="1554.81" as="sourcePoint" />
+            <mxPoint x="6780.5" y="1446.81" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-33" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-37" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;strokeWidth=4;shape=taperedArrow;fillColor=#60a917;strokeColor=#2D7600;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Jk77cpwlHjD9_idw4m5m-78">
+        <mxCell id="1ppinTF25liXS-hAtsbo-33" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-37" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;strokeWidth=4;shape=taperedArrow;fillColor=#60a917;strokeColor=#2D7600;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1ppinTF25liXS-hAtsbo-78">
           <mxGeometry relative="1" x="-0.0462" as="geometry">
-            <mxPoint x="7245" y="1622.1231996941042" as="sourcePoint" />
-            <mxPoint x="7322.5" y="1618.87" as="targetPoint" />
+            <mxPoint x="7263" y="1514.1231996941042" as="sourcePoint" />
+            <mxPoint x="7340.5" y="1510.87" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-34" connectable="0" parent="Jk77cpwlHjD9_idw4m5m-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;fontColor=#006600;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;SI&lt;/b&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="1ppinTF25liXS-hAtsbo-34" connectable="0" parent="1ppinTF25liXS-hAtsbo-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;fontColor=#006600;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;SI&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.1422" y="4" as="geometry">
             <mxPoint x="24" y="5" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-35" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-37" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;fillColor=#e51400;strokeColor=#B20000;shape=taperedArrow;strokeWidth=4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="Jk77cpwlHjD9_idw4m5m-40">
+        <mxCell id="1ppinTF25liXS-hAtsbo-35" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-37" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;fillColor=#e51400;strokeColor=#B20000;shape=taperedArrow;strokeWidth=4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="1ppinTF25liXS-hAtsbo-40">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="7027.33" y="1720.9499999999998" as="sourcePoint" />
+            <mxPoint x="7045.33" y="1612.9499999999998" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-36" connectable="0" parent="Jk77cpwlHjD9_idw4m5m-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;fontColor=#FF0000;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;NO&lt;/b&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="1ppinTF25liXS-hAtsbo-36" connectable="0" parent="1ppinTF25liXS-hAtsbo-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;fontColor=#FF0000;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;NO&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry relative="1" x="0.0047" y="-5" as="geometry">
             <mxPoint x="5" y="-4" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-37" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;b&gt;¿Los materiales fueron entregados?&lt;/b&gt;" vertex="1">
-          <mxGeometry height="125" width="352" x="6879" y="1484.12" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-37" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;b&gt;¿Los materiales fueron entregados?&lt;/b&gt;" vertex="1">
+          <mxGeometry height="125" width="352" x="6897" y="1376.12" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-38" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-78" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="Jk77cpwlHjD9_idw4m5m-42">
+        <mxCell id="1ppinTF25liXS-hAtsbo-38" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-78" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="1ppinTF25liXS-hAtsbo-42">
           <mxGeometry relative="1" x="0.2272" as="geometry">
-            <mxPoint x="7931.67" y="1618.88" as="sourcePoint" />
+            <mxPoint x="7949.67" y="1510.88" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-39" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Jk77cpwlHjD9_idw4m5m-78">
+        <mxCell id="1ppinTF25liXS-hAtsbo-39" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1ppinTF25liXS-hAtsbo-78">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="7611" y="1547.37" as="targetPoint" />
+            <mxPoint x="7629" y="1439.37" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Se hace el &lt;b&gt;reclamo a barraca&lt;/b&gt; y se &lt;b&gt;envía nuevamente a plazo &lt;/b&gt;el expediente, a la unidad&amp;nbsp;&lt;b&gt;&quot;Plazos - 5044&quot; por 5 días.&lt;/b&gt;&amp;nbsp;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="122.5" width="586.5" x="7318" y="1333" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Se hace el &lt;b&gt;reclamo a barraca&lt;/b&gt; y se &lt;b&gt;envía nuevamente a plazo &lt;/b&gt;el expediente, a la unidad&amp;nbsp;&lt;b&gt;&quot;Plazos - 5044&quot; por 5 días.&lt;/b&gt;&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="122.5" width="586.5" x="7336" y="1225" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-41" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-42" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;curved=0;" target="Jk77cpwlHjD9_idw4m5m-58">
+        <mxCell id="1ppinTF25liXS-hAtsbo-41" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-42" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;curved=0;" target="1ppinTF25liXS-hAtsbo-58">
           <mxGeometry relative="1" x="0.0187" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;El área administrativa se comunica con el ciudadano&lt;/b&gt; para:&lt;/font&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Cerciorarse&lt;/b&gt;&amp;nbsp;de que los &lt;b&gt;materiales&lt;/b&gt; fueron &lt;b&gt;entregados de acuerdo con la fecha del remito&lt;/b&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Informar el plazo que tendrá para realizar la&amp;nbsp;obra (60 días)&lt;/b&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="183" width="781" x="8058" y="1578.87" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;El área administrativa se comunica con el ciudadano&lt;/b&gt; para:&lt;/font&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Cerciorarse&lt;/b&gt;&amp;nbsp;de que los &lt;b&gt;materiales&lt;/b&gt; fueron &lt;b&gt;entregados de acuerdo con la fecha del remito&lt;/b&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Informar el plazo que tendrá para realizar la&amp;nbsp;obra (60 días)&lt;/b&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="183" width="781" x="8076" y="1470.87" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-43" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Jk77cpwlHjD9_idw4m5m-60">
+        <mxCell id="1ppinTF25liXS-hAtsbo-43" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1ppinTF25liXS-hAtsbo-60">
           <mxGeometry relative="1" x="-0.6364" as="geometry">
-            <mxPoint x="6077" y="2271.99" as="sourcePoint" />
+            <mxPoint x="6095" y="2163.99" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-44" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-48" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;curved=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="Jk77cpwlHjD9_idw4m5m-50">
+        <mxCell id="1ppinTF25liXS-hAtsbo-44" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-48" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;curved=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="1ppinTF25liXS-hAtsbo-50">
           <mxGeometry relative="1" x="-0.3147" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-45" connectable="0" parent="Jk77cpwlHjD9_idw4m5m-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=#003300;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;SI&lt;/b&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="1ppinTF25liXS-hAtsbo-45" connectable="0" parent="1ppinTF25liXS-hAtsbo-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=#003300;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;SI&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.4466" y="-5" as="geometry">
             <mxPoint x="-25" y="5" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-46" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-48" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="Jk77cpwlHjD9_idw4m5m-74">
+        <mxCell id="1ppinTF25liXS-hAtsbo-46" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-48" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="1ppinTF25liXS-hAtsbo-74">
           <mxGeometry relative="1" x="0.2974" as="geometry">
-            <mxPoint x="7984.998269661403" y="2748" as="sourcePoint" />
-            <mxPoint x="8769.21" y="2746.0000000000005" as="targetPoint" />
+            <mxPoint x="8002.998269661403" y="2640" as="sourcePoint" />
+            <mxPoint x="8787.21" y="2638.0000000000005" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-47" connectable="0" parent="Jk77cpwlHjD9_idw4m5m-46" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=#FF0000;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;NO&lt;/b&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="1ppinTF25liXS-hAtsbo-47" connectable="0" parent="1ppinTF25liXS-hAtsbo-46" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=#FF0000;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;NO&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry relative="1" x="0.1422" y="-1" as="geometry">
             <mxPoint x="-40" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-48" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;b&gt;¿La obra fue ejecutada?&lt;/b&gt;" vertex="1">
-          <mxGeometry height="125" width="352" x="7641.5" y="2599" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-48" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;b&gt;¿La obra fue ejecutada?&lt;/b&gt;" vertex="1">
+          <mxGeometry height="125" width="352" x="7659.5" y="2491" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-49" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-55">
+        <mxCell id="1ppinTF25liXS-hAtsbo-49" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-55">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Se da pase &lt;/b&gt;al área de arquitectura del CCZ,&lt;b&gt; &quot;Arquitectura y urbanismo - 8723&quot;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;El técnico (Pablo Damacela) verifica&lt;/b&gt;&lt;b&gt;&amp;nbsp;la utilización de los materiales&lt;/b&gt; correspondientes&lt;b&gt; mediante una inspección&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
-          <mxGeometry height="177" width="658" x="6755" y="2776" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Se da pase &lt;/b&gt;al área de arquitectura del CCZ,&lt;b&gt; &quot;Arquitectura y urbanismo - 8723&quot;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;El técnico (Pablo Damacela) verifica&lt;/b&gt;&lt;b&gt;&amp;nbsp;la utilización de los materiales&lt;/b&gt; correspondientes&lt;b&gt; mediante una inspección&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="177" width="658" x="6773" y="2668" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-51" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-55" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;shape=taperedArrow;strokeWidth=4;fillColor=#60a917;strokeColor=#2D7600;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Jk77cpwlHjD9_idw4m5m-57">
+        <mxCell id="1ppinTF25liXS-hAtsbo-51" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-55" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;shape=taperedArrow;strokeWidth=4;fillColor=#60a917;strokeColor=#2D7600;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1ppinTF25liXS-hAtsbo-57">
           <mxGeometry relative="1" x="-0.1374" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-52" connectable="0" parent="Jk77cpwlHjD9_idw4m5m-51" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;fontColor=#003300;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;SI&lt;/b&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="1ppinTF25liXS-hAtsbo-52" connectable="0" parent="1ppinTF25liXS-hAtsbo-51" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;fontColor=#003300;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;SI&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.2321" y="-1" as="geometry">
             <mxPoint x="18" y="-4" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-53" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=arrow;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;" target="Jk77cpwlHjD9_idw4m5m-74">
+        <mxCell id="1ppinTF25liXS-hAtsbo-53" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=arrow;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;" target="1ppinTF25liXS-hAtsbo-74">
           <mxGeometry relative="1" x="-0.3748" as="geometry">
-            <mxPoint x="8034" y="3397.26" as="targetPoint" />
+            <mxPoint x="8052" y="3289.26" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-54" connectable="0" parent="Jk77cpwlHjD9_idw4m5m-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=#FF0000;" value="&lt;b&gt;&lt;font style=&quot;font-size: 25px;&quot;&gt;NO&lt;/font&gt;&lt;/b&gt;" vertex="1">
+        <mxCell id="1ppinTF25liXS-hAtsbo-54" connectable="0" parent="1ppinTF25liXS-hAtsbo-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=#FF0000;" value="&lt;b&gt;&lt;font style=&quot;font-size: 25px;&quot;&gt;NO&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.6995" y="-84" as="geometry">
             <mxPoint x="-121" y="-128" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-55" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;b&gt;¿La obra fue ejecutada correctamente?&lt;/b&gt;" vertex="1">
-          <mxGeometry height="125" width="352" x="6908" y="3095" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-55" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;b&gt;¿La obra fue ejecutada correctamente?&lt;/b&gt;" vertex="1">
+          <mxGeometry height="125" width="352" x="6926" y="2987" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-56" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-67">
+        <mxCell id="1ppinTF25liXS-hAtsbo-56" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-67">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-57" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;verticalAlign=bottom;" value="&lt;b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 25px;&quot;&gt;El técnico encargado de la inspección comunica lo visto en obra adjuntando informe y material fotográfico.&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size: 25px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/b&gt;" vertex="1">
-          <mxGeometry height="118" width="704" x="7460.000000000001" y="3147" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-57" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;verticalAlign=bottom;" value="&lt;b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 25px;&quot;&gt;El técnico encargado de la inspección comunica lo visto en obra adjuntando informe y material fotográfico.&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size: 25px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="118" width="704" x="7478.000000000001" y="3039" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;verticalAlign=middle;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Se da pase a la unidad&lt;b&gt; &quot;Despacho plazos - 5044&quot;&lt;/b&gt; &lt;b&gt;manteniendo el expediente por 60 días&lt;/b&gt;&lt;br&gt;&lt;/font&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="198.74" width="590" x="5334" y="1945" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;verticalAlign=middle;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Se da pase a la unidad&lt;b&gt; &quot;Despacho plazos - 5044&quot;&lt;/b&gt; &lt;b&gt;manteniendo el expediente por 60 días&lt;/b&gt;&lt;br&gt;&lt;/font&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="198.74" width="590" x="5352" y="1837" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-59" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-65">
+        <mxCell id="1ppinTF25liXS-hAtsbo-59" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-65">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;verticalAlign=middle;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Transcurrido el tiempo &lt;/b&gt;correspondiente el &lt;b&gt;expediente regresa&lt;/b&gt; a la unidad de &lt;b&gt;&quot;Despacho trámite - 1251&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 25px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;b&gt;&quot;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;El área administrativa se comunica con el ciudadano &lt;/b&gt;para &lt;b&gt;cerciorarse de la utilización de los materiales&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
-          <mxGeometry height="194" width="748" x="6033" y="1946.74" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;verticalAlign=middle;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Transcurrido el tiempo &lt;/b&gt;correspondiente el &lt;b&gt;expediente regresa&lt;/b&gt; a la unidad de &lt;b&gt;&quot;Despacho trámite - 1251&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 25px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;b&gt;&quot;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;El área administrativa se comunica con el ciudadano &lt;/b&gt;para &lt;b&gt;cerciorarse de la utilización de los materiales&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="194" width="748" x="6051" y="1838.74" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-61" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-70">
+        <mxCell id="1ppinTF25liXS-hAtsbo-61" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-70">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-62" connectable="0" parent="Jk77cpwlHjD9_idw4m5m-61" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=#006600;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;SI&lt;/b&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="1ppinTF25liXS-hAtsbo-62" connectable="0" parent="1ppinTF25liXS-hAtsbo-61" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=#006600;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;SI&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.0058" y="4" as="geometry">
             <mxPoint x="-12" y="4" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-63" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-65" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;curved=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Jk77cpwlHjD9_idw4m5m-50">
+        <mxCell id="1ppinTF25liXS-hAtsbo-63" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-65" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;curved=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1ppinTF25liXS-hAtsbo-50">
           <mxGeometry relative="1" x="-0.1405" as="geometry">
             <Array as="points" />
-            <mxPoint x="7736" y="2860" as="sourcePoint" />
-            <mxPoint x="7569" y="1946.8249999999998" as="targetPoint" />
+            <mxPoint x="7754" y="2752" as="sourcePoint" />
+            <mxPoint x="7587" y="1838.8249999999998" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-64" connectable="0" parent="Jk77cpwlHjD9_idw4m5m-63" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderWidth,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=25;fontStyle=1;fontColor=#FF0000;" value="NO" vertex="1">
+        <mxCell id="1ppinTF25liXS-hAtsbo-64" connectable="0" parent="1ppinTF25liXS-hAtsbo-63" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderWidth,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=25;fontStyle=1;fontColor=#FF0000;" value="NO" vertex="1">
           <mxGeometry relative="1" x="0.2132" y="2" as="geometry">
             <mxPoint x="-2" y="-77" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-65" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;b&gt;¿El ciudadano pide extender el plazo concedido?&lt;/b&gt;" vertex="1">
-          <mxGeometry height="125" width="352" x="6908" y="1981.2399999999998" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-65" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;b&gt;¿El ciudadano pide extender el plazo concedido?&lt;/b&gt;" vertex="1">
+          <mxGeometry height="125" width="352" x="6926" y="1873.2399999999998" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-66" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-68">
+        <mxCell id="1ppinTF25liXS-hAtsbo-66" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-68">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-67" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;verticalAlign=middle;" value="&lt;b style=&quot;font-size: 25px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Se da pase a la unidad &quot;Fondo habitacional de emergencia - 5025&quot; y se asigna al expediente un cargo de conducción para que archive el mismo&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="118" width="658" x="8263" y="3147" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-67" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;verticalAlign=middle;" value="&lt;b style=&quot;font-size: 25px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Se da pase a la unidad &quot;Fondo habitacional de emergencia - 5025&quot; y se asigna al expediente un cargo de conducción para que archive el mismo&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="118" width="658" x="8281" y="3039" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-68" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fad9d5;strokeColor=#ae4132;strokeWidth=2;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;FIN&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="80" width="197.5" x="9095" y="3166" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-68" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fad9d5;strokeColor=#ae4132;strokeWidth=2;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;FIN&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="197.5" x="9113" y="3058" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-69" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-72">
+        <mxCell id="1ppinTF25liXS-hAtsbo-69" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-72">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-70" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Se da pase&lt;/b&gt; al equipo de conducción (&lt;b&gt;Dirección - 9680&lt;/b&gt;) &lt;b&gt;quien resuelve si el plazo será concedido&amp;nbsp;&lt;/b&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="129" width="751" x="7442" y="1978.74" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-70" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Se da pase&lt;/b&gt; al equipo de conducción (&lt;b&gt;Dirección - 9680&lt;/b&gt;) &lt;b&gt;quien resuelve si el plazo será concedido&amp;nbsp;&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="129" width="751" x="7460" y="1870.74" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-71" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-72" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Jk77cpwlHjD9_idw4m5m-79">
+        <mxCell id="1ppinTF25liXS-hAtsbo-71" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-72" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1ppinTF25liXS-hAtsbo-79">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="7817.5" y="2363" as="targetPoint" />
+            <mxPoint x="7835.5" y="2255" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-72" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Concedido el plazo, se da pase &lt;/b&gt;nuevamente a la unidad &lt;b&gt;&quot;Despacho plazos - 5044&quot;&lt;/b&gt; &lt;b&gt;manteniéndose en ella 30 días más.&lt;/b&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="129" width="751" x="7442" y="2176" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-72" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Concedido el plazo, se da pase &lt;/b&gt;nuevamente a la unidad &lt;b&gt;&quot;Despacho plazos - 5044&quot;&lt;/b&gt; &lt;b&gt;manteniéndose en ella 30 días más.&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="129" width="751" x="7460" y="2068" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-73" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-68">
+        <mxCell id="1ppinTF25liXS-hAtsbo-73" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-68">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-74" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Se da pase al equipo de conducción (Dirección - 9680) quien resolverá como proseguir&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="129" width="650.5" x="8257" y="2597" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-74" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Se da pase al equipo de conducción (Dirección - 9680) quien resolverá como proseguir&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="129" width="650.5" x="8275" y="2489" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-75" edge="1" parent="1" source="Jk77cpwlHjD9_idw4m5m-79" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="Jk77cpwlHjD9_idw4m5m-48">
+        <mxCell id="1ppinTF25liXS-hAtsbo-75" edge="1" parent="1" source="1ppinTF25liXS-hAtsbo-79" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="1ppinTF25liXS-hAtsbo-48">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="7817.5" y="2513" as="sourcePoint" />
+            <mxPoint x="7835.5" y="2405" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-76" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 25px;&quot;&gt;&amp;nbsp;&lt;b&gt;El área administrativa se comunica con barraca y registra&lt;/b&gt; en expediente la fecha de la llamada&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 25px;&quot;&gt;Se &lt;b&gt;mantiene a plazo&lt;/b&gt; en la unidad &quot;&lt;b&gt;Plazo - 5044&lt;/b&gt;&quot; &lt;b&gt;por 5 días&amp;nbsp; &amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
-          <mxGeometry height="221.38" width="688" x="5291" y="1420" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-76" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 25px;&quot;&gt;&amp;nbsp;&lt;b&gt;El área administrativa se comunica con barraca y registra&lt;/b&gt; en expediente la fecha de la llamada&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 25px;&quot;&gt;Se &lt;b&gt;mantiene a plazo&lt;/b&gt; en la unidad &quot;&lt;b&gt;Plazo - 5044&lt;/b&gt;&quot; &lt;b&gt;por 5 días&amp;nbsp; &amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="221.38" width="688" x="5309" y="1312" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-77" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Transcurrido el plazo &lt;/b&gt;el expediente &lt;b&gt;vuelve a &quot;Despacho trámite - 1251&quot;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Si no llegó ningún mail &lt;/b&gt;de la barraca, &lt;b&gt;el área administrativa se comunica con barraca&lt;/b&gt;&amp;nbsp;y consulta si se hizo&lt;b&gt;&amp;nbsp;entrega de los materiales&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
-          <mxGeometry height="221.38" width="688" x="6093" y="1436" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-77" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=1;strokeWidth=2;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Transcurrido el plazo &lt;/b&gt;el expediente &lt;b&gt;vuelve a &quot;Despacho trámite - 1251&quot;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Si no llegó ningún mail &lt;/b&gt;de la barraca, &lt;b&gt;el área administrativa se comunica con barraca&lt;/b&gt;&amp;nbsp;y consulta si se hizo&lt;b&gt;&amp;nbsp;entrega de los materiales&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="221.38" width="688" x="6111" y="1328" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-78" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Se adjunta el remito&lt;/b&gt; correspondiente &lt;b&gt;en la unidad&lt;/b&gt; &lt;b&gt;&quot;Plazos - 5044&quot; &lt;/b&gt;y &lt;b&gt;se actualiza la planilla de seguimiento de material&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="122.5" width="586.5" x="7318" y="1609.12" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-78" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Se adjunta el remito&lt;/b&gt; correspondiente &lt;b&gt;en la unidad&lt;/b&gt; &lt;b&gt;&quot;Plazos - 5044&quot; &lt;/b&gt;y &lt;b&gt;se actualiza la planilla de seguimiento de material&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="122.5" width="586.5" x="7336" y="1501.12" as="geometry" />
         </mxCell>
-        <mxCell id="Jk77cpwlHjD9_idw4m5m-79" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Transcurrido el plazo el expediente regresa a la unidad de &quot;Despacho trámite - 1251&quot;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;El área administrativa se comunica con el ciudadano para cerciorarse de la utilización de los materiales&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
-          <mxGeometry height="129" width="751" x="7442" y="2379" as="geometry" />
+        <mxCell id="1ppinTF25liXS-hAtsbo-79" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;roundedPerimeter=1;shadow=1;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Transcurrido el plazo el expediente regresa a la unidad de &quot;Despacho trámite - 1251&quot;&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;El área administrativa se comunica con el ciudadano para cerciorarse de la utilización de los materiales&lt;/b&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="129" width="751" x="7460" y="2271" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
