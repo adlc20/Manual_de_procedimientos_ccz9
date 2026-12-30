@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" pages="5">
-  <diagram name="permiso de demolición " id="iBYj-Wv1Wu308Qr-pEn7">
-    <mxGraphModel dx="7959" dy="1930" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4681" pageHeight="3300" background="light-dark(#F4F6F9,#121212)" math="0" shadow="0">
+  <diagram name="permiso de demolición " id="74h7UX71gnFfjdCTY4TZ">
+    <mxGraphModel dx="11536" dy="4036" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4681" pageHeight="3300" background="light-dark(#F4F6F9,#121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -33,7 +33,7 @@
             <mxPoint x="715.75" y="1544" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <UserObject label="&lt;font style=&quot;font-size: 35px;&quot;&gt;¿Cómo se agenda con arquitectura?&lt;/font&gt;" link="data:page/id,pi9inTQn7j9umQWspcks" id="CWtgm5ZEY0Ev6g10tI6H-10">
+        <UserObject label="&lt;font style=&quot;font-size: 35px;&quot;&gt;¿Cómo se agenda con arquitectura?&lt;/font&gt;" link="data:page/id,9GnsJSogr4OsCfaFt3Tv" id="CWtgm5ZEY0Ev6g10tI6H-10">
           <mxCell parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;dashed=1;dashPattern=12 12;fillColor=#d0cee2;strokeColor=#56517e;strokeWidth=3;" vertex="1">
             <mxGeometry height="238" width="493" x="231.75" y="1098" as="geometry" />
           </mxCell>
@@ -93,7 +93,7 @@
         <mxCell id="CWtgm5ZEY0Ev6g10tI6H-28" edge="1" parent="1" source="CWtgm5ZEY0Ev6g10tI6H-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;fillColor=#fad7ac;strokeColor=#b46504;strokeWidth=3;" target="CWtgm5ZEY0Ev6g10tI6H-23">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <UserObject label="&lt;font style=&quot;font-size: 35px;&quot;&gt;¿Cómo se da un informe de deuda o cómo se genera una factura?&lt;/font&gt;" link="data:page/id,5K6TDV75cV7kZQXax_US" id="CWtgm5ZEY0Ev6g10tI6H-29">
+        <UserObject label="&lt;font style=&quot;font-size: 35px;&quot;&gt;¿Cómo se da un informe de deuda o cómo se genera una factura?&lt;/font&gt;" link="data:page/id,ensPCjxjIjP7Oqunefna" id="CWtgm5ZEY0Ev6g10tI6H-29">
           <mxCell parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;dashed=1;dashPattern=12 12;fillColor=#fad7ac;strokeColor=#b46504;strokeWidth=3;" vertex="1">
             <mxGeometry height="238" width="493" x="502" y="2288" as="geometry" />
           </mxCell>
@@ -214,7 +214,7 @@
         <mxCell id="CWtgm5ZEY0Ev6g10tI6H-91" edge="1" parent="1" source="CWtgm5ZEY0Ev6g10tI6H-81" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;strokeWidth=3;fillColor=#e1d5e7;strokeColor=#9673a6;" target="CWtgm5ZEY0Ev6g10tI6H-79">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <UserObject label="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 35px;&quot;&gt;¿Cómo se genera una factura por demolición?&lt;/span&gt;&lt;/div&gt;" link="data:page/id,021d3QHvGeN1oEbviBrY" id="CWtgm5ZEY0Ev6g10tI6H-81">
+        <UserObject label="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 35px;&quot;&gt;¿Cómo se genera una factura por demolición?&lt;/span&gt;&lt;/div&gt;" link="data:page/id,ZpRQG_otjV-Id7OPtjmo" id="CWtgm5ZEY0Ev6g10tI6H-81">
           <mxCell parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;dashed=1;dashPattern=12 12;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=3;verticalAlign=middle;align=left;size=0.3042744442932588;" vertex="1">
             <mxGeometry height="266" width="518" x="430" y="3686" as="geometry" />
           </mxCell>
@@ -230,7 +230,7 @@
         <mxCell id="CWtgm5ZEY0Ev6g10tI6H-97" edge="1" parent="1" source="CWtgm5ZEY0Ev6g10tI6H-96" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#76608a;strokeColor=#432D57;dashed=1;dashPattern=8 8;strokeWidth=3;" target="CWtgm5ZEY0Ev6g10tI6H-83">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <UserObject label="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 35px;&quot;&gt;¿Cómo se obtiene la constancia de pago en GIC?&lt;/span&gt;&lt;/div&gt;" link="data:page/id,CHh-p2jVSCTnDYF1qBro" id="CWtgm5ZEY0Ev6g10tI6H-96">
+        <UserObject label="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 35px;&quot;&gt;¿Cómo se obtiene la constancia de pago en GIC?&lt;/span&gt;&lt;/div&gt;" link="data:page/id,-I_RdZh33LxkwEPjMAdK" id="CWtgm5ZEY0Ev6g10tI6H-96">
           <mxCell parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;dashed=1;dashPattern=12 12;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=3;verticalAlign=middle;align=left;size=0.3042744442932588;" vertex="1">
             <mxGeometry height="266" width="518" x="1823" y="4013.5" as="geometry" />
           </mxCell>
@@ -330,7 +330,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="agenda con arquitectura" id="pi9inTQn7j9umQWspcks">
+  <diagram name="agenda con arquitectura" id="9GnsJSogr4OsCfaFt3Tv">
     <mxGraphModel grid="0" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="4681" pageHeight="3300" background="light-dark(#F4F6F9,#121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
@@ -391,16 +391,16 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="GIC: informe de deuda y generación de factura " id="5K6TDV75cV7kZQXax_US">
-    <mxGraphModel dx="7959" dy="1930" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4681" pageHeight="3300" background="light-dark(#F4F6F9,#121212)" math="0" shadow="0">
+  <diagram name="GIC: informe de deuda y generación de factura " id="ensPCjxjIjP7Oqunefna">
+    <mxGraphModel dx="9425" dy="5550" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4681" pageHeight="3300" background="light-dark(#F4F6F9,#121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="6JM5MXFk1UY9pml6Eqjv-1" parent="1" style="verticalLabelPosition=bottom;verticalAlign=middle;html=1;shape=mxgraph.basic.patternFillRect;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#EDF2F7;strokeWidth=0;dashed=1;dashPattern=1 4;rounded=1;align=center;fontFamily=Helvetica;fontSize=12;fontColor=#2D3748;" value="" vertex="1">
-          <mxGeometry height="181" width="8107" x="32" y="83" as="geometry" />
+          <mxGeometry height="181" width="9288" x="32" y="83" as="geometry" />
         </mxCell>
         <mxCell id="6JM5MXFk1UY9pml6Eqjv-2" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.patternFillRect;fillStyle=auto;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#E0E5EB;strokeWidth=0;strokeColor=default;opacity=50;fontColor=#ffffff;shadow=0;comic=0;align=center;fontFamily=Helvetica;fontSize=12;gradientColor=none;" value="" vertex="1">
-          <mxGeometry height="102" width="8107" x="32" y="264" as="geometry" />
+          <mxGeometry height="102" width="9288" x="32" y="264" as="geometry" />
         </mxCell>
         <mxCell id="SQfrFiPQ5hv3MZoILlAt-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 45px;&quot;&gt;&lt;font style=&quot;&quot;&gt;&lt;i style=&quot;&quot;&gt;Flujograma&lt;/i&gt;&lt;/font&gt;:&amp;nbsp;&lt;/font&gt;" vertex="1">
           <mxGeometry height="53" width="360" x="1389" y="286.5" as="geometry" />
@@ -413,33 +413,33 @@
         </mxCell>
         <mxCell id="t-r8iKQgu3wD7VYucxT7-3" edge="1" parent="1" source="S6WnfXaVb5Il64NzhUXM-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="z_I4EHjGJUVTbwpPew6N-1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="1180.9862068965517" y="820.0699999999998" as="targetPoint" />
+            <mxPoint x="1188.3562068965518" y="643.7599999999998" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="S6WnfXaVb5Il64NzhUXM-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#D5E8D4;strokeColor=#82b366;strokeWidth=6;gradientColor=none;fontSize=25;" value="&lt;font style=&quot;font-size: 45px;&quot;&gt;&lt;b style=&quot;&quot;&gt;INICIO&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="267.37" width="267.37" x="660.5" y="698.68" as="geometry" />
+          <mxGeometry height="267.37" width="267.37" x="667.87" y="522.3699999999999" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-8" edge="1" parent="1" source="z_I4EHjGJUVTbwpPew6N-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="z_I4EHjGJUVTbwpPew6N-1" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;INGRESAR ALSISTEMA:&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;GIC&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="139.5" width="514" x="1093" y="762.62" as="geometry" />
+          <mxGeometry height="139.5" width="514" x="1100.3700000000001" y="586.31" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-2" edge="1" parent="1" source="z_I4EHjGJUVTbwpPew6N-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="z_I4EHjGJUVTbwpPew6N-2" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=25;strokeWidth=2;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;¿Qué &lt;b&gt;documentación debe presentar&lt;/b&gt; el ciudadano?&amp;nbsp;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="229.75" width="550" x="3207" y="717.49" as="geometry" />
+          <mxGeometry height="229.75" width="550" x="3214.37" y="541.1800000000001" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-48" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=25;verticalAlign=bottom;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;Facturas anteriores &lt;/b&gt;(originales o en foto)&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&amp;nbsp;o&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;b&gt;T&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;itulo de propiedad&lt;/b&gt; o &lt;b&gt;certificado notarial originales&lt;/b&gt;, o también pueden presentar el contrato de alquiler certificado o emitido por ANDA, PORTO, Contaduría, etc.&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="312.12" width="888" x="3928" y="676.31" as="geometry" />
+          <mxGeometry height="312.12" width="888" x="3935.37" y="500" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-20" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;curved=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="IKqF56bZ9UlXndpXJWin-18">
           <mxGeometry relative="1" x="0.4002" as="geometry">
-            <mxPoint x="5817.44" y="973.05" as="targetPoint" />
+            <mxPoint x="5824.8099999999995" y="796.74" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-21" connectable="0" parent="IKqF56bZ9UlXndpXJWin-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=#FF0000;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b style=&quot;&quot;&gt;NO&lt;/b&gt;&lt;/font&gt;" vertex="1">
@@ -456,19 +456,19 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-3" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=25;strokeWidth=2;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;¿El solicitante&lt;b style=&quot;&quot;&gt; tiene la documentación&lt;/b&gt;&amp;nbsp;necesaria?&amp;nbsp;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="235.87" width="501" x="5008" y="714.3699999999999" as="geometry" />
+          <mxGeometry height="235.87" width="501" x="5015.37" y="538.06" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-45" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="z_I4EHjGJUVTbwpPew6N-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=25;roundedPerimeter=1;shadow=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=3;" value="&lt;span style=&quot;font-size: 35px;&quot;&gt;TRIBUTOS DOMICILIARIOS&lt;/span&gt;" vertex="1">
-          <mxGeometry height="147" width="528" x="2507" y="758.87" as="geometry" />
+          <mxGeometry height="147" width="528" x="2514.37" y="582.56" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-114" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;shape=taperedArrow;strokeWidth=4;" target="IKqF56bZ9UlXndpXJWin-113">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=25;roundedPerimeter=1;shadow=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=3;" value="&lt;span style=&quot;font-size: 35px;&quot;&gt;CONTRIBUCIÓN INMOBILIARIA&lt;/span&gt;" vertex="1">
-          <mxGeometry height="147" width="528" x="1812" y="1104" as="geometry" />
+          <mxGeometry height="147" width="528" x="1819.3700000000001" y="927.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-9" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-5">
           <mxGeometry relative="1" as="geometry" />
@@ -477,50 +477,50 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-7" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;fontSize=25;strokeWidth=2;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;¿Qué &lt;b&gt;factura necesita el ciudadano&lt;/b&gt;?&amp;nbsp;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="229.75" width="550" x="1801" y="717.49" as="geometry" />
+          <mxGeometry height="229.75" width="550" x="1808.3700000000001" y="541.1800000000001" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-15" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-13">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-16" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="5250" y="1425.3227539999998" as="sourcePoint" />
-            <mxPoint x="5250" y="2250.0000000000005" as="targetPoint" />
+            <mxPoint x="5257.37" y="1249.0127539999999" as="sourcePoint" />
+            <mxPoint x="5257.37" y="2073.6900000000005" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-11" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;fontSize=25;strokeWidth=2;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;¿Qué requiere el ciudadano?&lt;/b&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="229.75" width="550" x="4984" y="1199.5" as="geometry" />
+          <mxGeometry height="229.75" width="550" x="4991.37" y="1023.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-51" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-24">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=25;roundedPerimeter=1;shadow=1;fillColor=#b1ddf0;strokeColor=#10739e;strokeWidth=3;" value="&lt;span style=&quot;font-size: 35px;&quot;&gt;INFORME DE DEUDA&lt;/span&gt;" vertex="1">
-          <mxGeometry height="147" width="528" x="5764" y="1241.8200000000002" as="geometry" />
+          <mxGeometry height="147" width="528" x="5771.37" y="1065.5100000000002" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-54" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-52">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=25;roundedPerimeter=1;shadow=1;fillColor=#fad9d5;strokeColor=#ae4132;strokeWidth=3;" value="&lt;span style=&quot;font-size: 35px;&quot;&gt;EMISIÓN DE FACTURAS&lt;/span&gt;" vertex="1">
-          <mxGeometry height="147" width="528" x="4995" y="2252" as="geometry" />
+          <mxGeometry height="147" width="528" x="5002.37" y="2075.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-23" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-22">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fontSize=25;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;Si &lt;b&gt;el ciudadano desea demostrar su calidad de propietario u ocupante&lt;/b&gt;, agendar al ciudadano en&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;font&gt;&lt;u&gt;&lt;b&gt;Servicios de Ingresos Inmobiliarios&lt;/b&gt;&lt;/u&gt; para que realice una d&lt;/font&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;eclaración jurada&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="265.5" width="888" x="5737.49" y="699.62" as="geometry" />
+          <mxGeometry height="265.5" width="888" x="5744.86" y="523.31" as="geometry" />
         </mxCell>
         <UserObject label="LINK  A  LA  AGENDA" linkTarget="_blank" link="https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=INMOB&amp;recurso=atencionalpublico&amp;pagina_retorno=http://www.montevideo.gub.uy&amp;solo_cuerpo=false" id="IKqF56bZ9UlXndpXJWin-19">
           <mxCell parent="1" style="fontStyle=4;rounded=1;overflow=hidden;spacing=10;fontSize=25;fillColor=#e1d5e7;strokeColor=#9673a6;fillStyle=solid;sketch=1;curveFitting=1;jiggle=2;fontColor=#3333FF;" vertex="1">
-            <mxGeometry height="48" width="501" x="5915.49" y="889.62" as="geometry" />
+            <mxGeometry height="48" width="501" x="5922.86" y="713.31" as="geometry" />
           </mxCell>
         </UserObject>
         <mxCell id="IKqF56bZ9UlXndpXJWin-22" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=25;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;FIN&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="131.75" width="305.51" x="6806.49" y="766.5" as="geometry" />
+          <mxGeometry height="131.75" width="305.51" x="6813.86" y="590.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-27" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;curved=0;" target="IKqF56bZ9UlXndpXJWin-26">
           <mxGeometry relative="1" x="0.5316" as="geometry">
             <Array as="points">
-              <mxPoint x="6751.5" y="1198" />
+              <mxPoint x="6758.87" y="1021.69" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -532,7 +532,7 @@
         <mxCell id="IKqF56bZ9UlXndpXJWin-30" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;" target="IKqF56bZ9UlXndpXJWin-29">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="6751.5" y="1704" />
+              <mxPoint x="6758.87" y="1527.69" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -542,28 +542,28 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-24" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=25;strokeWidth=2;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;¿Contamos con el&lt;b&gt; número de cuenta corriente&lt;/b&gt;?&lt;/font&gt;" vertex="1">
-          <mxGeometry height="193" width="479" x="6512" y="1218.5" as="geometry" />
+          <mxGeometry height="193" width="479" x="6519.37" y="1042.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-32" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-29">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-26" parent="1" style="whiteSpace=wrap;html=1;align=left;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Buscar por el padrón&lt;/b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt; de la propiedad en:&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&quot;&lt;b&gt;Consultas generales&quot;&lt;/b&gt; - &lt;b&gt;&quot;contribución inmobiliaria &quot;&lt;/b&gt; -&amp;nbsp; &lt;b&gt;&quot;cuentas corrientes por unidad catastral&quot;&lt;/b&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(cliquear &quot;linterna&quot;) escribimos&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;&quot;padrón&quot; y &quot;unidad&quot;&lt;/b&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(cliquear &quot;linterna&quot;)&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&amp;nbsp;Se arrojan todas las cuentas del padrón y &lt;b&gt;se elige la solicitada&lt;/b&gt; para copiar el número de cuenta&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="383" width="946" x="7112" y="1006.5" as="geometry" />
+          <mxGeometry height="383" width="946" x="7119.37" y="830.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-34" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-33">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-29" parent="1" style="whiteSpace=wrap;html=1;align=left;fontSize=25;verticalAlign=top;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Ingresar &lt;/b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;a:&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;&amp;nbsp;&quot;Consultas generales&quot;&lt;/b&gt;- &lt;b&gt;&quot;informe de deuda&quot;&lt;/b&gt;, (cliquear &quot;linterna&quot;) y acceder &lt;b&gt;por número de cuenta &lt;/b&gt;corriente, escribirlo (cliquear &quot;linterna&quot;).&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Cliquear &quot;informe de deuda&quot;&lt;/b&gt; para acceder.&amp;nbsp;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Revisar&lt;/b&gt; &lt;b&gt;deuda anterior&lt;/b&gt;, deuda &lt;b&gt;actual,&lt;/b&gt; deuda&lt;b&gt; a vencer &lt;/b&gt;y &lt;b&gt;el total &lt;/b&gt;de la deuda.&amp;nbsp;&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="345" width="946" x="7112" y="1531.5" as="geometry" />
+          <mxGeometry height="345" width="946" x="7119.37" y="1355.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-39" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-37">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=25;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;Por último&lt;b&gt; cliquear &quot;imprimir deuda&quot;&lt;/b&gt; &lt;b&gt;y&lt;/b&gt; &lt;b&gt;entregar el informe&lt;/b&gt; al ciudadano&amp;nbsp;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="270" width="388" x="8268" y="1569" as="geometry" />
+          <mxGeometry height="270" width="388" x="8275.369999999999" y="1392.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-35" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=25;shadow=1;" value="&lt;font&gt;&lt;b&gt;FIN&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="111" width="276" x="8917.75" y="1348" as="geometry" />
+          <mxGeometry height="111" width="276" x="8925.119999999999" y="1171.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-40" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-35">
           <mxGeometry relative="1" x="0.2984" as="geometry" />
@@ -576,10 +576,10 @@
         <mxCell id="IKqF56bZ9UlXndpXJWin-63" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-37" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.75;entryY=0;entryDx=0;entryDy=0;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;curved=0;" target="IKqF56bZ9UlXndpXJWin-14">
           <mxGeometry relative="1" x="-0.7635" as="geometry">
             <Array as="points">
-              <mxPoint x="9055.8" y="2057.9" />
-              <mxPoint x="5391" y="2057.9" />
+              <mxPoint x="9063.169999999998" y="1881.5900000000001" />
+              <mxPoint x="5398.37" y="1881.5900000000001" />
             </Array>
-            <mxPoint x="8518.832390921456" y="2184.58810533796" as="targetPoint" />
+            <mxPoint x="8526.202390921455" y="2008.27810533796" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-64" connectable="0" parent="IKqF56bZ9UlXndpXJWin-63" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=#67AB9F;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;SI&lt;/b&gt;&lt;/font&gt;" vertex="1">
@@ -588,7 +588,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-37" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=25;strokeWidth=2;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;¿El ciudadano quiere generar una factura por la&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;deuda?&lt;/span&gt;&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="154" width="479" x="8816.25" y="1627" as="geometry" />
+          <mxGeometry height="154" width="479" x="8823.619999999999" y="1450.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-56" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-55">
           <mxGeometry relative="1" as="geometry" />
@@ -601,7 +601,7 @@
         <mxCell id="IKqF56bZ9UlXndpXJWin-59" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-52" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;curved=0;" target="IKqF56bZ9UlXndpXJWin-58">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="5949.5" y="2699.6" />
+              <mxPoint x="5956.87" y="2523.29" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -611,19 +611,19 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-52" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=25;strokeWidth=2;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;¿Contamos con el&lt;b&gt; número de cuenta corriente&lt;/b&gt;?&lt;/font&gt;" vertex="1">
-          <mxGeometry height="181" width="469" x="5715" y="2235" as="geometry" />
+          <mxGeometry height="181" width="469" x="5722.37" y="2058.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-61" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-58">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-55" parent="1" style="whiteSpace=wrap;html=1;align=left;fontSize=25;verticalAlign=top;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Buscar por el padrón&lt;/b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt; de la propiedad en:&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;ol&gt;&lt;li style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;&quot;Consultas generales&quot; &lt;/b&gt;-&lt;b&gt; &quot;contribución inmobiliaria &quot;&lt;/b&gt; -&amp;nbsp; &lt;b&gt;&quot;cuentas corrientes por unidad catastral&quot;&lt;/b&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(cliquear &quot;linterna&quot;) escribimos&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;&quot;padrón&quot; y &quot;unidad&quot;&lt;/b&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(cliquear &quot;linterna&quot;)&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&amp;nbsp;Se arrojan todas las cuentas del padrón y se &lt;b&gt;elige la solicitada&lt;/b&gt; para copiar el número de cuenta&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="326" width="986" x="6489" y="2162.5" as="geometry" />
+          <mxGeometry height="326" width="986" x="6496.37" y="1986.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-68" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-58" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;curved=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="IKqF56bZ9UlXndpXJWin-67">
           <mxGeometry relative="1" x="-0.1996" as="geometry">
             <Array as="points">
-              <mxPoint x="7100" y="2855.1" />
-              <mxPoint x="7610.5" y="2855.1" />
+              <mxPoint x="7107.37" y="2678.79" />
+              <mxPoint x="7617.87" y="2678.79" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -634,7 +634,7 @@
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-72" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-58" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;curved=0;" target="IKqF56bZ9UlXndpXJWin-76">
           <mxGeometry relative="1" x="-0.2832" as="geometry">
-            <mxPoint x="6864" y="3133.2207550000003" as="targetPoint" />
+            <mxPoint x="6871.37" y="2956.9107550000003" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-73" connectable="0" parent="IKqF56bZ9UlXndpXJWin-72" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=#67AB9F;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;SI&lt;/b&gt;&lt;/font&gt;" vertex="1">
@@ -643,37 +643,37 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-58" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;¿Es una deuda en procuración?&amp;nbsp;&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="157" width="472" x="6746" y="2621.12" as="geometry" />
+          <mxGeometry height="157" width="472" x="6753.37" y="2444.81" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-65" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;dashed=1;dashPattern=8 8;" value="" vertex="1">
-          <mxGeometry height="163.12" width="97" x="7218" y="2618.06" as="geometry" />
+          <mxGeometry height="163.12" width="97" x="7225.37" y="2441.75" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-66" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;Revisar&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;informe de deuda&amp;nbsp;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="143.56" width="320" x="7276" y="2629.84" as="geometry" />
+          <mxGeometry height="143.56" width="320" x="7283.37" y="2453.53" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-79" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-78">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-67" parent="1" style="whiteSpace=wrap;html=1;align=left;fontSize=25;verticalAlign=top;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;white-space: pre-wrap; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Ingresar&lt;/b&gt; a :&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 35px;&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt; &lt;b&gt;&quot;Facturación&quot;&lt;/b&gt; - &lt;b&gt;&quot;mantenimiento de documentos&quot;&lt;/b&gt;, &lt;b&gt;acceso&lt;/b&gt; de &lt;b&gt;&quot;número de cuenta corriente&quot;&lt;/b&gt; (cliqueamos &quot;linterna&quot;) &lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 35px;&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;b&gt;Escribir el número de cuenta&lt;/b&gt; (cliquear &quot;linterna&quot;)  nos permite visualizar el tipo de cuenta&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;white-space: pre-wrap; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Cliquear &quot;mantenimiento&quot;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="388" width="719" x="7251" y="2945.5" as="geometry" />
+          <mxGeometry height="388" width="719" x="7258.37" y="2769.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-109" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-76" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-107">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-76" parent="1" style="whiteSpace=wrap;html=1;align=left;fontSize=25;verticalAlign=top;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;white-space: pre-wrap; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;Aunque se pague la totalidad de la deuda o parte de ella:&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Eliminar la última factura&lt;/b&gt;, cliquear &lt;b&gt;&quot;anular documento&quot; y&lt;/b&gt; luego&lt;b&gt; &quot;generar&quot;&lt;/b&gt; para crear una nueva factura&lt;/font&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="285" width="696" x="6050" y="2945.5" as="geometry" />
+          <mxGeometry height="285" width="696" x="6057.37" y="2769.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-81" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-78" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-80">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-78" parent="1" style="whiteSpace=wrap;html=1;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;p&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;white-space: pre-wrap; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;Revisar&lt;/b&gt; datos: &lt;/span&gt;&lt;/div&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;ol&gt;&lt;li style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;b&gt;Fecha de vencimiento&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;b&gt;Fecha de pago&lt;/b&gt; (se entiende que este NO estaría pago)&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;b&gt;Situación&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/span&gt;&lt;/font&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;font face=&quot;Arial, sans-serif&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="311" width="719" x="7251" y="3407.5" as="geometry" />
+          <mxGeometry height="311" width="719" x="7258.37" y="3231.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-83" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-80" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=3;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-82">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-80" parent="1" style="whiteSpace=wrap;html=1;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;font&gt;Se elige la &lt;b&gt;última factura&lt;/b&gt; y&lt;/font&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;se &lt;b&gt;cliquea&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;&amp;nbsp;&quot;ver documento&quot;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="115" width="719" x="7251" y="3820.5" as="geometry" />
+          <mxGeometry height="115" width="719" x="7258.37" y="3644.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-85" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-84">
           <mxGeometry relative="1" as="geometry" />
@@ -692,58 +692,58 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-82" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=25;strokeWidth=2;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;¿Está &lt;b&gt;vencida&lt;/b&gt; la factura?&lt;/font&gt;" vertex="1">
-          <mxGeometry height="157" width="447.85" x="7386.58" y="4050.5" as="geometry" />
+          <mxGeometry height="157" width="447.85" x="7393.95" y="3874.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-88" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-84" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-87">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-84" parent="1" style="whiteSpace=wrap;html=1;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;&quot;Imprimir duplicado&quot; &lt;/b&gt;para que el &lt;b&gt;ciudadano abone&lt;/b&gt; la factura.&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="166" width="595" x="8085" y="4046" as="geometry" />
+          <mxGeometry height="166" width="595" x="8092.37" y="3869.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-87" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=25;shadow=1;" value="&lt;font&gt;&lt;b&gt;FIN&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="134" width="241" x="8842" y="4062" as="geometry" />
+          <mxGeometry height="134" width="241" x="8849.369999999999" y="3885.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-98" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-90" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-92">
           <mxGeometry relative="1" x="0.6806" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-90" parent="1" style="whiteSpace=wrap;html=1;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;&amp;nbsp;Borrar la factura:&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;cliquear &quot;anular documento&quot; &lt;/b&gt;y luego &lt;b&gt;&quot;generar&quot;&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="176" width="485" x="7367" y="4345" as="geometry" />
+          <mxGeometry height="176" width="485" x="7374.37" y="4168.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-99" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-92" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-94">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-92" parent="1" style="whiteSpace=wrap;html=1;align=left;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Acceder por número de cuenta&lt;/b&gt; (cliquear &quot;linterna&quot; ), escribirlo (cliquear &quot;linterna&quot; )&lt;/font&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&amp;nbsp; Agregar&amp;nbsp; &lt;b&gt;&quot;año hasta&quot;&lt;/b&gt; y &lt;b&gt;&quot;cuota hasta&quot;&lt;/b&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Cliquear &quot;ver documento&quot;&lt;/b&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="207.5" width="715" x="7252" y="4643.5" as="geometry" />
+          <mxGeometry height="207.5" width="715" x="7259.37" y="4467.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-101" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-95">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-94" parent="1" style="whiteSpace=wrap;html=1;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;Si la factura se presenta correcta, &lt;b&gt;cliquear &quot;emitir documento&quot; y entregar la factura &lt;/b&gt;correspondiente&lt;/font&gt;" vertex="1">
-          <mxGeometry height="207.5" width="592" x="7313.51" y="4973.5" as="geometry" />
+          <mxGeometry height="207.5" width="592" x="7320.88" y="4797.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-103" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-95" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-102">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-95" parent="1" style="whiteSpace=wrap;html=1;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Informar al ciudadano&lt;/b&gt; que &lt;b&gt;la próxima&lt;/b&gt; factura &lt;b&gt;deberá concurrir a emitirla&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="207.5" width="592" x="7313.5" y="5313.5" as="geometry" />
+          <mxGeometry height="207.5" width="592" x="7320.87" y="5137.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-102" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=25;shadow=1;" value="&lt;font&gt;&lt;b&gt;FIN&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="115" width="265" x="7477" y="5635.5" as="geometry" />
+          <mxGeometry height="115" width="265" x="7484.37" y="5459.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-106" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-107" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=gap;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-108">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-107" parent="1" style="whiteSpace=wrap;html=1;align=left;fontSize=25;verticalAlign=top;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;ol&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;Acceder por&amp;nbsp;&lt;b&gt; &quot;documento en procuración&quot;&lt;/b&gt; (cliquear &quot;linterna&quot;)&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Ingresar el número de cuenta&lt;/b&gt; corriente (cliquear &quot;linterna&quot; ), verificar si es la cuenta correspondiente&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Ingresar &lt;/b&gt;el &lt;b&gt;&quot;período hasta&quot; &lt;/b&gt;y &lt;b&gt;cliquear&lt;/b&gt; &lt;b&gt;&quot;ver documento&quot;&lt;/b&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="348" width="696" x="6050" y="3333.5" as="geometry" />
+          <mxGeometry height="348" width="696" x="6057.37" y="3157.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-112" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-108" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-110">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-108" parent="1" style="whiteSpace=wrap;html=1;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;div&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Cliquear&lt;/b&gt; &lt;b&gt;&quot;emitir documento&quot; y entregar la nueva factura &lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="151" width="696" x="6050" y="3801.5" as="geometry" />
+          <mxGeometry height="151" width="696" x="6057.37" y="3625.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-110" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=25;shadow=1;" value="&lt;font&gt;&lt;b&gt;FIN&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="134" width="241" x="6277.5" y="4062" as="geometry" />
+          <mxGeometry height="134" width="241" x="6284.87" y="3885.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-117" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-113" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-116">
           <mxGeometry relative="1" as="geometry" />
@@ -752,25 +752,25 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-113" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;fontSize=25;strokeWidth=2;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;¿Qué requiere el ciudadano?&lt;/b&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="229.75" width="550" x="1801" y="1392" as="geometry" />
+          <mxGeometry height="229.75" width="550" x="1808.3700000000001" y="1215.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-121" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-116" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-120">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-116" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=25;roundedPerimeter=1;shadow=1;fillColor=#b1ddf0;strokeColor=#10739e;strokeWidth=3;" value="&lt;span style=&quot;font-size: 35px;&quot;&gt;INFORME DE DEUDA&lt;/span&gt;" vertex="1">
-          <mxGeometry height="147" width="528" x="2651" y="1433.38" as="geometry" />
+          <mxGeometry height="147" width="528" x="2658.37" y="1257.0700000000002" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-150" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-118" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-149">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-118" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=25;roundedPerimeter=1;shadow=1;fillColor=#fad9d5;strokeColor=#ae4132;strokeWidth=3;" value="&lt;span style=&quot;font-size: 35px;&quot;&gt;EMISIÓN DE FACTURAS&lt;/span&gt;" vertex="1">
-          <mxGeometry height="147" width="528" x="665" y="1433.38" as="geometry" />
+          <mxGeometry height="147" width="528" x="672.37" y="1257.0700000000002" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-123" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-120" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-122">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-120" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=25;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;Esta información &lt;b&gt;se entrega si&lt;/b&gt; el solicitante &lt;b&gt;tiene &lt;u&gt;vinculación jurídica&lt;/u&gt;&lt;/b&gt; con el padrón.&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Presentando su cédula y el&amp;nbsp;título de propiedad o certificado notarial original&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="255" width="753" x="2538.5" y="1734" as="geometry" />
+          <mxGeometry height="255" width="753" x="2545.87" y="1557.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-128" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-122" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-125">
           <mxGeometry relative="1" as="geometry" />
@@ -789,21 +789,21 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-122" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=25;strokeWidth=2;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;¿El solicitante&lt;b&gt; tiene la documentación&lt;/b&gt; ?&amp;nbsp;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="165" width="462" x="2684" y="2120.5" as="geometry" />
+          <mxGeometry height="165" width="462" x="2691.37" y="1944.19" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-124" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-125" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;entryX=0.5;entryY=0;entryDx=0;entryDy=0;curved=0;" target="IKqF56bZ9UlXndpXJWin-127">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-125" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fontSize=25;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;Si &lt;b&gt;el ciudadano desea demostrar su calidad de propietario u ocupante&lt;/b&gt;, agendar al ciudadano en&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;font&gt;&lt;u&gt;&lt;b&gt;Servicios de Ingresos Inmobiliarios&lt;/b&gt;&lt;/u&gt; para que realice una d&lt;/font&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;eclaración jurada&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="260.5" width="858" x="3463" y="2072.75" as="geometry" />
+          <mxGeometry height="260.5" width="858" x="3470.37" y="1896.44" as="geometry" />
         </mxCell>
         <UserObject label="LINK  A  LA  AGENDA" linkTarget="_blank" link="https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=INMOB&amp;recurso=atencionalpublico&amp;pagina_retorno=http://www.montevideo.gub.uy&amp;solo_cuerpo=false" id="IKqF56bZ9UlXndpXJWin-126">
           <mxCell parent="1" style="fontStyle=4;rounded=1;overflow=hidden;spacing=10;fontSize=25;fillColor=#e1d5e7;strokeColor=#9673a6;fillStyle=solid;sketch=1;curveFitting=1;jiggle=2;fontColor=#3333FF;" vertex="1">
-            <mxGeometry height="57" width="577.5" x="3614" y="2256.75" as="geometry" />
+            <mxGeometry height="57" width="577.5" x="3621.37" y="2080.44" as="geometry" />
           </mxCell>
         </UserObject>
         <mxCell id="IKqF56bZ9UlXndpXJWin-127" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=25;" value="&lt;font&gt;&lt;b&gt;FIN&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="124" width="239" x="4401" y="2275" as="geometry" />
+          <mxGeometry height="124" width="239" x="4408.37" y="2098.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-134" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-130" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-133">
           <mxGeometry relative="1" as="geometry" />
@@ -822,25 +822,25 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-130" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=25;strokeWidth=2;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;¿Contamos con el número de cuenta corriente?&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="182" width="462" x="2684" y="2469" as="geometry" />
+          <mxGeometry height="182" width="462" x="2691.37" y="2292.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-139" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-133" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=4;shape=taperedArrow;fillColor=#60a917;strokeColor=#2D7600;curved=0;" target="IKqF56bZ9UlXndpXJWin-136">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-133" parent="1" style="whiteSpace=wrap;html=1;align=left;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Buscar por el padrón&lt;/b&gt; de la propiedad en:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&quot;&lt;b&gt;Consultas generales&quot;&lt;/b&gt; - &lt;b&gt;&quot;contribución inmobiliaria &quot;&lt;/b&gt; -&amp;nbsp; &lt;b&gt;&quot;cuentas corrientes por unidad catastral&quot;&lt;/b&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(cliquear &quot;linterna&quot;) escribimos&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;&quot;padrón&quot; y &quot;unidad&quot;&lt;/b&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(cliquear &quot;linterna&quot;)&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&amp;nbsp;Se arrojan todas las cuentas del padrón y &lt;b&gt;se elige la solicitada&lt;/b&gt; para copiar el número de cuenta&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="411" width="852" x="3463" y="2458" as="geometry" />
+          <mxGeometry height="411" width="852" x="3470.37" y="2281.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-141" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-136" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-140">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-136" parent="1" style="whiteSpace=wrap;html=1;align=left;fontSize=25;verticalAlign=top;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Ingresar &lt;/b&gt;a:&lt;/font&gt;&lt;div&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;&amp;nbsp;&quot;Consultas generales&quot;&lt;/b&gt;- &lt;b&gt;&quot;informe de deuda&quot;&lt;/b&gt;, (cliquear &quot;linterna&quot;) y acceder &lt;b&gt;por número de cuenta &lt;/b&gt;corriente, escribirlo (cliquear &quot;linterna&quot;).&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Cliquear &quot;informe de deuda&quot;&lt;/b&gt; para acceder.&amp;nbsp;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Revisar&lt;/b&gt; &lt;b&gt;deuda anterior&lt;/b&gt;, deuda &lt;b&gt;actual,&lt;/b&gt; deuda&lt;b&gt; a vencer &lt;/b&gt;y &lt;b&gt;el total &lt;/b&gt;de la deuda.&amp;nbsp;&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="360" width="808.26" x="2510.87" y="2869" as="geometry" />
+          <mxGeometry height="360" width="808.26" x="2518.24" y="2692.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-145" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-140" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-143">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-140" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;Por último&lt;b&gt; cliquear &quot;imprimir deuda&quot;&lt;/b&gt; &lt;b&gt;y&lt;/b&gt; &lt;b&gt;entregar el informe&lt;/b&gt; al ciudadano&amp;nbsp;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="102" width="808.26" x="2510.87" y="3343" as="geometry" />
+          <mxGeometry height="102" width="808.26" x="2518.24" y="3166.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-147" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-143" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-146">
           <mxGeometry relative="1" as="geometry" />
@@ -851,65 +851,65 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-143" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=25;strokeWidth=2;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;¿El ciudadano quiere generar una factura por la&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;deuda?&lt;/span&gt;&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="196" width="549" x="2640.5" y="3559" as="geometry" />
+          <mxGeometry height="196" width="549" x="2647.87" y="3382.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-146" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=25;" value="&lt;font&gt;FIN&lt;/font&gt;" vertex="1">
-          <mxGeometry height="96" width="257" x="2786.5" y="3957" as="geometry" />
+          <mxGeometry height="92" width="257" x="2793.87" y="3782.69" as="geometry" />
         </mxCell>
-        <mxCell id="IKqF56bZ9UlXndpXJWin-152" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-149" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=4;shape=taperedArrow;fillColor=#60a917;strokeColor=#2D7600;curved=0;" target="IKqF56bZ9UlXndpXJWin-151">
+        <mxCell id="IKqF56bZ9UlXndpXJWin-152" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-149" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=4;shape=taperedArrow;fillColor=#60a917;strokeColor=#2D7600;curved=0;endWidth=0;" target="IKqF56bZ9UlXndpXJWin-151">
           <mxGeometry relative="1" x="0.4423" as="geometry">
             <Array as="points">
-              <mxPoint x="797" y="2001.71" />
-              <mxPoint x="383.7" y="2001.71" />
+              <mxPoint x="804.37" y="1825.39" />
+              <mxPoint x="449.07" y="1825.39" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="IKqF56bZ9UlXndpXJWin-155" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-149" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;curved=0;" target="IKqF56bZ9UlXndpXJWin-154">
+        <mxCell id="eqJ7OELHvs-GuKONcuWo-1" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-149" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=taperedArrow;strokeWidth=4;fillColor=#60a917;strokeColor=#2D7600;curved=0;" target="IKqF56bZ9UlXndpXJWin-154">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1061" y="2031.31" />
-              <mxPoint x="1476.3" y="2031.31" />
+              <mxPoint x="1068.3700000000001" y="1836.5900000000001" />
+              <mxPoint x="1447.67" y="1836.5900000000001" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-149" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=25;strokeWidth=2;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;¿Qué&lt;b&gt; documentación &lt;/b&gt;debe presentar el ciudadano?&lt;/font&gt;" vertex="1">
-          <mxGeometry height="194" width="528" x="665" y="1753.01" as="geometry" />
+          <mxGeometry height="194" width="528" x="672.37" y="1576.7" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-161" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=taperedArrow;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;curved=0;">
           <mxGeometry relative="1" x="-0.1239" as="geometry">
             <Array as="points">
-              <mxPoint x="383.7" y="2568.5" />
-              <mxPoint x="929" y="2568.5" />
+              <mxPoint x="391.07" y="2392.19" />
+              <mxPoint x="936.37" y="2392.19" />
             </Array>
-            <mxPoint x="383.7250000000013" y="2501.0099999999998" as="sourcePoint" />
-            <mxPoint x="929" y="2698.0000000000005" as="targetPoint" />
+            <mxPoint x="391.0950000000013" y="2324.7" as="sourcePoint" />
+            <mxPoint x="936.37" y="2521.6900000000005" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-151" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=25;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;Se realiza la facturación si el solicitante &lt;b&gt;tiene &lt;u&gt;vinculación jurídica&lt;/u&gt; &lt;/b&gt;con el padrón:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Presentando su cédula y el&amp;nbsp;título de propiedad o certificado notarial original&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="363" width="799.45" x="-16" y="2130.01" as="geometry" />
+          <mxGeometry height="363" width="799.45" x="49.370000000000005" y="1953.7000000000003" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-153" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=25;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;Padrón con deuda en procuración&amp;nbsp;&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="73.44" width="336.37" x="431" y="1924.01" as="geometry" />
+          <mxGeometry height="73.44" width="336.37" x="438.37" y="1747.7" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-162" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-154" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;curved=0;" target="IKqF56bZ9UlXndpXJWin-160">
-          <mxGeometry relative="1" x="-0.1257" as="geometry">
+          <mxGeometry relative="1" x="-0.2405" as="geometry">
             <Array as="points">
-              <mxPoint x="1476.3" y="2568.8" />
-              <mxPoint x="929" y="2568.8" />
+              <mxPoint x="1447.67" y="2392.4900000000002" />
+              <mxPoint x="936.37" y="2392.4900000000002" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-154" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=25;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;El ciudadano debe &lt;b&gt;presentar una factura&amp;nbsp; de &lt;u&gt;tres o menos períodos&lt;/u&gt;&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;o&lt;br&gt;&lt;/font&gt;&lt;div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;En &lt;b&gt;caso de que no tenga&lt;/b&gt; una factura o esta sea más antigua al plazo requerido, &lt;b&gt;se solicitará&lt;/b&gt; la&lt;b&gt; &lt;u&gt;vinculación jurídica &lt;/u&gt;con el padrón:&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Presentando su cédula y el título de propiedad o certificado notarial original&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="363" width="966.56" x="993" y="2130.01" as="geometry" />
+          <mxGeometry height="363" width="966.56" x="964.37" y="1953.7000000000003" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-156" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#23445d;fillColor=#bac8d3;align=center;verticalAlign=middle;rounded=0;fontSize=25;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;Padrón sin deuda&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="73.44" width="288" x="1142" y="1924.01" as="geometry" />
+          <mxGeometry height="73.44" width="288" x="1149.3700000000001" y="1747.7" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-157" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;dashed=1;dashPattern=8 8;" value="" vertex="1">
-          <mxGeometry height="163.12" width="97" x="1439" y="1879.17" as="geometry" />
+          <mxGeometry height="163.12" width="97" x="1446.3700000000001" y="1702.8600000000001" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-158" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;Revisar&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;informe de deuda&amp;nbsp;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="143.56" width="320" x="1485" y="1888.9500000000003" as="geometry" />
+          <mxGeometry height="143.56" width="320" x="1492.3700000000001" y="1712.6400000000003" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-165" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-160" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-163">
           <mxGeometry relative="1" as="geometry" />
@@ -928,23 +928,23 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-160" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=25;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;¿El solicitante&lt;b&gt; tiene la documentación&lt;/b&gt; necesaria ?&amp;nbsp;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="171" width="516" x="671" y="2690" as="geometry" />
+          <mxGeometry height="171" width="516" x="678.37" y="2513.69" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-168" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-163" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-167">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-163" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fontSize=25;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;Si el ciudadano &lt;b&gt;desea demostrar su calidad de propietario&lt;/b&gt; &lt;b&gt;u ocupante&lt;/b&gt;, &lt;b&gt;agendar&lt;/b&gt; al ciudadano en&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;font&gt;&lt;u&gt;&lt;b&gt;Servicios de Ingresos Inmobiliarios &lt;/b&gt;&lt;/u&gt;para que realice una d&lt;/font&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;eclaración jurada&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="338" width="709" x="1477" y="2606.5" as="geometry" />
+          <mxGeometry height="338" width="709" x="1484.3700000000001" y="2430.19" as="geometry" />
         </mxCell>
         <UserObject label="LINK A LA  AGENDA" link="https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=INMOB&amp;recurso=atencionalpublico&amp;pagina_retorno=http://www.montevideo.gub.uy&amp;solo_cuerpo=false" id="IKqF56bZ9UlXndpXJWin-164">
           <mxCell parent="1" style="fontStyle=4;rounded=1;overflow=hidden;spacing=10;fontSize=25;fillColor=#e1d5e7;strokeColor=#9673a6;fillStyle=solid;sketch=1;curveFitting=1;jiggle=2;fontColor=#3333FF;" vertex="1">
-            <mxGeometry height="66" width="375" x="1645" y="2838" as="geometry" />
+            <mxGeometry height="66" width="375" x="1652.3700000000001" y="2661.69" as="geometry" />
           </mxCell>
         </UserObject>
         <mxCell id="IKqF56bZ9UlXndpXJWin-167" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=25;" value="&lt;font&gt;FIN&lt;/font&gt;" vertex="1">
-          <mxGeometry height="96" width="257" x="1703" y="3085" as="geometry" />
+          <mxGeometry height="96" width="257" x="1711.3700000000001" y="2824.69" as="geometry" />
         </mxCell>
-        <mxCell id="IKqF56bZ9UlXndpXJWin-172" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-169" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-171">
+        <mxCell id="IKqF56bZ9UlXndpXJWin-172" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-169" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-171">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-173" connectable="0" parent="IKqF56bZ9UlXndpXJWin-172" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=#FF0000;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;NO&lt;/b&gt;&lt;/font&gt;" vertex="1">
@@ -961,13 +961,15 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-169" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=25;strokeWidth=2;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;¿Contamos con el&lt;b&gt; número de cuenta corriente&lt;/b&gt;?&lt;/font&gt;" vertex="1">
-          <mxGeometry height="160.57" width="537" x="660.5" y="3092.21" as="geometry" />
+          <mxGeometry height="160.57" width="537" x="667.87" y="2915.9" as="geometry" />
         </mxCell>
-        <mxCell id="IKqF56bZ9UlXndpXJWin-176" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-171" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-174">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="IKqF56bZ9UlXndpXJWin-176" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-171" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;curved=0;" target="IKqF56bZ9UlXndpXJWin-174">
+          <mxGeometry relative="1" x="-0.228" as="geometry">
+            <mxPoint x="1556.2099999999998" y="3594.6900000000014" as="sourcePoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-171" parent="1" style="whiteSpace=wrap;html=1;align=left;fontSize=25;verticalAlign=middle;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Buscar por el padrón&lt;/b&gt; de la propiedad en:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;&quot;Consultas generales&quot; &lt;/b&gt;-&lt;b&gt; &quot;contribución inmobiliaria &quot;&lt;/b&gt; -&amp;nbsp; &lt;b&gt;&quot;cuentas corrientes por unidad catastral&quot;&lt;/b&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(cliquear &quot;linterna&quot;) escribimos&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;&quot;padrón&quot; y &quot;unidad&quot;&lt;/b&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(cliquear &quot;linterna&quot;)&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&amp;nbsp;Se arrojan todas las cuentas del padrón y se &lt;b&gt;elige la solicitada&lt;/b&gt; para copiar el número de cuenta&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="486.44" width="856.56" x="-433" y="2929.27" as="geometry" />
+          <mxGeometry height="486.44" width="856.56" x="1110.3700000000001" y="3076.47" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-187" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-174" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-186">
           <mxGeometry relative="1" x="0.4489" as="geometry" />
@@ -986,40 +988,42 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-174" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=25;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;¿Es una deuda en procuración?&amp;nbsp;&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="163.12" width="522" x="668" y="3467.6600000000003" as="geometry" />
+          <mxGeometry height="163.12" width="522" x="668.93" y="3682.4700000000007" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-180" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;dashed=1;dashPattern=8 8;" value="" vertex="1">
-          <mxGeometry height="163.12" width="97" x="1190" y="3467.66" as="geometry" />
+          <mxGeometry height="163.12" width="97" x="1190.93" y="3682.4700000000003" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-181" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;Revisar&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;informe de deuda&amp;nbsp;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="143.56" width="320" x="1236" y="3477.44" as="geometry" />
+          <mxGeometry height="143.56" width="320" x="1236.93" y="3692.2500000000005" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-194" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-186" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-193">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-186" parent="1" style="whiteSpace=wrap;html=1;align=left;fontSize=25;verticalAlign=top;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;white-space: pre-wrap; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Ingresar&lt;/b&gt; a :&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 35px;&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt; &lt;b&gt;&quot;Facturación&quot;&lt;/b&gt; - &lt;b&gt;&quot;mantenimiento de documentos&quot;&lt;/b&gt;, &lt;b&gt;acceso&lt;/b&gt; de &lt;b&gt;&quot;número de cuenta corriente&quot;&lt;/b&gt; (cliqueamos &quot;linterna&quot;) &lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 35px;&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;b&gt;Escribir el número de cuenta&lt;/b&gt; (cliquear &quot;linterna&quot;)  nos permite visualizar el tipo de cuenta&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;white-space: pre-wrap; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Cliquear &quot;mantenimiento&quot;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="381" width="723.5" x="1027" y="3838" as="geometry" />
+          <mxGeometry height="381" width="723.5" x="1027.93" y="4052.8099999999995" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-215" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-189" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-214">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-189" parent="1" style="whiteSpace=wrap;html=1;align=left;fontSize=25;verticalAlign=bottom;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 35px;&quot;&gt;Aunque se pague la totalidad de la deuda o parte de ella:&lt;/font&gt;&lt;/span&gt;&lt;div&gt;&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Eliminar la última factura&lt;/b&gt;, cliquear &lt;b&gt;&quot;anular documento&quot; y&lt;/b&gt; luego&lt;b&gt; &quot;generar&quot;&lt;/b&gt; para crear una nueva factura&lt;/font&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="381" width="602" x="84" y="3838" as="geometry" />
+          <mxGeometry height="381" width="602" x="172.74" y="4052.8099999999995" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-196" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-193" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-195">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-193" parent="1" style="whiteSpace=wrap;html=1;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;p&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;white-space: pre-wrap; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;Revisar&lt;/b&gt; datos: &lt;/span&gt;&lt;/div&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;ol&gt;&lt;li style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;b&gt;Fecha de vencimiento&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;b&gt;Fecha de pago&lt;/b&gt; (se entiende que este NO estaría pago)&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;b&gt;Situación&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/span&gt;&lt;/font&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;font face=&quot;Arial, sans-serif&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="273" width="723.5" x="1027" y="4332" as="geometry" />
+          <mxGeometry height="273" width="723.5" x="1027.93" y="4546.8099999999995" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-198" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-195" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-197">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-195" parent="1" style="whiteSpace=wrap;html=1;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;font&gt;Se elige la &lt;b&gt;última factura&lt;/b&gt; y&lt;/font&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;se &lt;b&gt;cliquea&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;&amp;nbsp;&quot;ver documento&quot;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="112.5" width="723.5" x="1027" y="4730" as="geometry" />
+          <mxGeometry height="112.5" width="723.5" x="1027.93" y="4944.8099999999995" as="geometry" />
         </mxCell>
-        <mxCell id="IKqF56bZ9UlXndpXJWin-200" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-197" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-199">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="IKqF56bZ9UlXndpXJWin-200" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-197" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#e51400;strokeColor=#B20000;strokeWidth=4;shape=taperedArrow;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1966.93" y="5238.8099999999995" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-201" connectable="0" parent="IKqF56bZ9UlXndpXJWin-200" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=#FF0000;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;NO&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.1516" y="5" as="geometry">
@@ -1035,60 +1039,64 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-197" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=25;strokeWidth=2;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;¿Está &lt;b&gt;vencida&lt;/b&gt; la factura?&lt;/font&gt;" vertex="1">
-          <mxGeometry height="142" width="461" x="1158.25" y="4953" as="geometry" />
+          <mxGeometry height="142" width="461" x="1159.18" y="5167.8099999999995" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-199" parent="1" style="whiteSpace=wrap;html=1;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;&quot;Imprimir duplicado&quot; &lt;/b&gt;para que el &lt;b&gt;ciudadano abone&lt;/b&gt; la factura.&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="169" width="522" x="1966" y="4939.5" as="geometry" />
+          <mxGeometry height="169" width="522" x="1949.3700000000001" y="5138.53" as="geometry" />
         </mxCell>
-        <mxCell id="IKqF56bZ9UlXndpXJWin-207" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-202" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-206">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="IKqF56bZ9UlXndpXJWin-207" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-202" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1845.93" y="5619.869999999998" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-202" parent="1" style="whiteSpace=wrap;html=1;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;&amp;nbsp;Borrar la factura:&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;cliquear &quot;anular documento&quot; &lt;/b&gt;y luego &lt;b&gt;&quot;generar&quot;&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="160" width="516.75" x="1130.38" y="5325" as="geometry" />
+          <mxGeometry height="160" width="516.75" x="1131.3100000000002" y="5539.8099999999995" as="geometry" />
         </mxCell>
-        <mxCell id="IKqF56bZ9UlXndpXJWin-209" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-206" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-208">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="IKqF56bZ9UlXndpXJWin-209" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-206" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2564.37" y="5604.089999999999" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-206" parent="1" style="whiteSpace=wrap;html=1;align=left;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font&gt;&lt;b&gt;Acceder por número de cuenta&lt;/b&gt; (cliquear &quot;linterna&quot; ), escribirlo (cliquear &quot;linterna&quot; )&lt;/font&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;font&gt;&amp;nbsp; Agregar&amp;nbsp; &lt;b&gt;&quot;año hasta&quot;&lt;/b&gt; y &lt;b&gt;&quot;cuota hasta&quot;&lt;/b&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font&gt;&lt;b&gt;Cliquear &quot;ver documento&quot;&lt;/b&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="207.5" width="522" x="1845" y="5301.25" as="geometry" />
+          <mxGeometry height="207.5" width="522" x="1828.3700000000001" y="5500.28" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-212" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-208" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-210">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-208" parent="1" style="whiteSpace=wrap;html=1;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font&gt;Si la factura se presenta correcta, &lt;b&gt;cliquear &quot;emitir documento&quot; y entregar la factura &lt;/b&gt;correspondiente&lt;/font&gt;" vertex="1">
-          <mxGeometry height="207.5" width="407.73" x="2581" y="5301.25" as="geometry" />
+          <mxGeometry height="207.5" width="407.73" x="2564.37" y="5484.28" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-213" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-210" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-211">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-210" parent="1" style="whiteSpace=wrap;html=1;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;font&gt;&lt;b&gt;Informar al ciudadano&lt;/b&gt; que &lt;b&gt;la próxima&lt;/b&gt; factura &lt;b&gt;deberá concurrir a emitirla&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="207.5" width="407.73" x="3169" y="5301.25" as="geometry" />
+          <mxGeometry height="207.5" width="407.73" x="3152.37" y="5484.28" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-211" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=25;" value="&lt;font&gt;&lt;b&gt;FIN&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="103" width="223" x="3743" y="5353.5" as="geometry" />
+          <mxGeometry height="103" width="223" x="3726.37" y="5536.53" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-218" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-214" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="IKqF56bZ9UlXndpXJWin-216">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-214" parent="1" style="whiteSpace=wrap;html=1;align=left;fontSize=25;verticalAlign=middle;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;ol&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;Acceder por&amp;nbsp;&lt;b&gt; &quot;documento en procuración&quot;&lt;/b&gt; (cliquear &quot;linterna&quot;)&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Ingresar el número de cuenta&lt;/b&gt; corriente (cliquear &quot;linterna&quot; ), verificar si es la cuenta correspondiente&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Ingresar &lt;/b&gt;el &lt;b&gt;&quot;período hasta&quot; &lt;/b&gt;y &lt;b&gt;cliquear&lt;/b&gt; &lt;b&gt;&quot;ver documento&quot;&lt;/b&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="401" width="602" x="84" y="4372" as="geometry" />
+          <mxGeometry height="401" width="602" x="172.74" y="4586.8099999999995" as="geometry" />
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-219" edge="1" parent="1" source="IKqF56bZ9UlXndpXJWin-216" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;curved=0;" target="IKqF56bZ9UlXndpXJWin-210">
-          <mxGeometry relative="1" as="geometry">
+          <mxGeometry relative="1" x="-0.0582" as="geometry">
             <Array as="points">
-              <mxPoint x="385" y="5661.9" />
-              <mxPoint x="3372.9" y="5661.9" />
+              <mxPoint x="473.77" y="5844.889999999999" />
+              <mxPoint x="3356.27" y="5844.889999999999" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="IKqF56bZ9UlXndpXJWin-216" parent="1" style="whiteSpace=wrap;html=1;fontSize=25;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;div&gt;&lt;div&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;Cliquear&lt;/b&gt; &lt;b&gt;&quot;emitir documento&quot; y entregar la nueva factura &lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="126" width="602" x="84" y="4908" as="geometry" />
+          <mxGeometry height="126" width="602" x="172.74" y="5122.8099999999995" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="GIC: factura de demolición " id="021d3QHvGeN1oEbviBrY">
-    <mxGraphModel grid="0" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="4681" pageHeight="3300" background="light-dark(#F4F6F9,#121212)" math="0" shadow="0">
+  <diagram name="GIC: factura de demolición " id="ZpRQG_otjV-Id7OPtjmo">
+    <mxGraphModel dx="3968" dy="2337" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4681" pageHeight="3300" background="light-dark(#F4F6F9,#121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1152,13 +1160,13 @@
         <mxCell id="8fxg5geI4stzzaW2RUIa-13" edge="1" parent="1" source="8fxg5geI4stzzaW2RUIa-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=4;shape=taperedArrow;fillColor=#60a917;strokeColor=#2D7600;" target="8fxg5geI4stzzaW2RUIa-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="8fxg5geI4stzzaW2RUIa-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=middle;align=center;labelPosition=center;verticalLabelPosition=middle;strokeWidth=3;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;Cliquear:&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;1) La &quot;flechita azul&quot; en el concepto &quot;Rubro&quot;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;2) Cliquear &quot;Demoliciones - 1067&quot;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="8fxg5geI4stzzaW2RUIa-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=middle;align=center;labelPosition=center;verticalLabelPosition=middle;strokeWidth=3;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;Cliquear:&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;1) La &quot;flechita azul&quot; en el concepto &quot;Rubro&quot;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;2) Cliquear &quot;Demoliciones - 1067&quot;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;-Cliquear Tab. -&lt;/font&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="263" width="893" x="2859.5" y="971" as="geometry" />
         </mxCell>
         <mxCell id="8fxg5geI4stzzaW2RUIa-14" edge="1" parent="1" source="8fxg5geI4stzzaW2RUIa-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="8fxg5geI4stzzaW2RUIa-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="8fxg5geI4stzzaW2RUIa-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=middle;align=center;labelPosition=center;verticalLabelPosition=middle;strokeWidth=3;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;Cliquear:&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;1) La &quot;flechita azul&quot; en el concepto &quot;Rubro&quot;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;2) Cliquear &quot;Demoliciones Regularización - 1066&quot;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="8fxg5geI4stzzaW2RUIa-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=middle;align=center;labelPosition=center;verticalLabelPosition=middle;strokeWidth=3;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;Cliquear:&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;1) La &quot;flechita azul&quot; en el concepto &quot;Rubro&quot;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;2) Cliquear &quot;Demoliciones Regularización -&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;&amp;nbsp;1066&quot;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;-Cliquear Tab.-&lt;/font&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="263" width="893" x="1753.5" y="1444.5" as="geometry" />
         </mxCell>
         <mxCell id="8fxg5geI4stzzaW2RUIa-16" edge="1" parent="1" source="8fxg5geI4stzzaW2RUIa-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="8fxg5geI4stzzaW2RUIa-15">
@@ -1185,11 +1193,74 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="GIC: Constancia de pago " id="CHh-p2jVSCTnDYF1qBro">
-    <mxGraphModel grid="0" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="4681" pageHeight="3300" background="light-dark(#F4F6F9,#121212)" math="0" shadow="0">
+  <diagram name="GIC: Constancia de pago " id="-I_RdZh33LxkwEPjMAdK">
+    <mxGraphModel dx="4713" dy="2775" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4681" pageHeight="3300" background="light-dark(#F4F6F9,#121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="Qp34sargFaDl5K6igICZ-1" parent="1" style="verticalLabelPosition=bottom;verticalAlign=middle;html=1;shape=mxgraph.basic.patternFillRect;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#EDF2F7;strokeWidth=0;dashed=1;dashPattern=1 4;rounded=1;align=center;fontFamily=Helvetica;fontSize=12;fontColor=#2D3748;" value="" vertex="1">
+          <mxGeometry height="181" width="4616" x="32" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Qp34sargFaDl5K6igICZ-2" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.patternFillRect;fillStyle=auto;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#E0E5EB;strokeWidth=0;strokeColor=default;opacity=50;fontColor=#ffffff;shadow=0;comic=0;align=center;fontFamily=Helvetica;fontSize=12;gradientColor=none;" value="" vertex="1">
+          <mxGeometry height="91" width="4616" x="32" y="213" as="geometry" />
+        </mxCell>
+        <mxCell id="m8sIuJYW4MHZ5PlZwFtT-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;font style=&quot;&quot;&gt;&lt;i style=&quot;&quot;&gt;Flujograma&lt;/i&gt;&lt;/font&gt;:&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="53" width="360" x="833" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="q2iE3p51melcqlzkRgWC-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 40px;&quot;&gt;COMPROBANTE DE PAGO: PERMISO DE DEMOLICIÓN&amp;nbsp;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="1601" x="1540" y="228.5" as="geometry" />
+        </mxCell>
+        <mxCell id="xd4hLdJp6bdAh0qePGJ7-2" edge="1" parent="1" source="kVoxSam9FuU2imYnT4yn-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;shape=taperedArrow;strokeWidth=4;" target="xd4hLdJp6bdAh0qePGJ7-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kVoxSam9FuU2imYnT4yn-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#D5E8D4;strokeColor=#82b366;strokeWidth=6;gradientColor=none;fontSize=25;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;INICIO&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="208" width="208" x="303.5" y="476" as="geometry" />
+        </mxCell>
+        <mxCell id="16z7BKdAGcPao4t4cJlp-1" edge="1" parent="1" source="xd4hLdJp6bdAh0qePGJ7-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;shape=taperedArrow;strokeWidth=4;" target="v2FOFJJIsJrSK4YhIEvq-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xd4hLdJp6bdAh0qePGJ7-1" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=3;rounded=1;roundedPerimeter=1;shadow=1;" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;INGRESAR AL SISTEMA:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;GIC&amp;nbsp;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="138.5" width="530" x="718.5" y="510.75" as="geometry" />
+        </mxCell>
+        <mxCell id="16z7BKdAGcPao4t4cJlp-3" edge="1" parent="1" source="v2FOFJJIsJrSK4YhIEvq-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;shape=taperedArrow;strokeWidth=4;" target="16z7BKdAGcPao4t4cJlp-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2FOFJJIsJrSK4YhIEvq-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=middle;align=center;labelPosition=center;verticalLabelPosition=middle;strokeWidth=3;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 40px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Ingresar en:&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 40px;&quot;&gt;1) Facturación&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 40px;&quot;&gt;2) Confirmación de pagos&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 40px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 40px;&quot;&gt;-Cliquear &quot;linterna&quot;-&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="310" width="792" x="1438.5" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="16z7BKdAGcPao4t4cJlp-10" edge="1" parent="1" source="16z7BKdAGcPao4t4cJlp-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;shape=taperedArrow;strokeWidth=4;" target="16z7BKdAGcPao4t4cJlp-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16z7BKdAGcPao4t4cJlp-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=middle;align=center;labelPosition=center;verticalLabelPosition=middle;strokeWidth=3;" value="&lt;div&gt;&lt;span style=&quot;font-size: 40px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 40px;&quot;&gt;Desde la información del N° de documento del recibo completar:&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 40px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;- Emisión&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size: 40px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;- Nro. Doc.&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 40px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 40px;&quot;&gt;-Cliquear Tab.-&amp;nbsp;&lt;br&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 40px;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="310" width="792" x="2504.5" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="-AgaXV9BgYnpB3VkcAyx-2" edge="1" parent="1" source="16z7BKdAGcPao4t4cJlp-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;shape=taperedArrow;strokeWidth=4;" target="-AgaXV9BgYnpB3VkcAyx-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16z7BKdAGcPao4t4cJlp-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=middle;align=center;labelPosition=center;verticalLabelPosition=middle;strokeWidth=3;" value="&lt;span style=&quot;font-size: 40px;&quot;&gt;Imprimir constancia de pago&lt;/span&gt;" vertex="1">
+          <mxGeometry height="310" width="792" x="2653.5" y="999" as="geometry" />
+        </mxCell>
+        <mxCell id="16z7BKdAGcPao4t4cJlp-12" edge="1" parent="1" source="16z7BKdAGcPao4t4cJlp-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="16z7BKdAGcPao4t4cJlp-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16z7BKdAGcPao4t4cJlp-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=middle;align=center;labelPosition=center;verticalLabelPosition=middle;strokeWidth=3;" value="&lt;span style=&quot;font-size: 40px;&quot;&gt;En &quot;Centro Cobro&quot; buscar con la &quot;flechita azul&quot; el número de agencia donde el ciudadano abonó&amp;nbsp;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="310" width="792" x="611.5" y="999" as="geometry" />
+        </mxCell>
+        <mxCell id="16z7BKdAGcPao4t4cJlp-11" edge="1" parent="1" source="16z7BKdAGcPao4t4cJlp-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;shape=taperedArrow;strokeWidth=4;curved=0;" target="16z7BKdAGcPao4t4cJlp-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16z7BKdAGcPao4t4cJlp-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=middle;align=center;labelPosition=center;verticalLabelPosition=middle;strokeWidth=3;" value="&lt;font style=&quot;font-size: 40px;&quot;&gt;Se autocompletará el nombre de la factura que se abonó y el monto de la misma&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="310" width="792" x="3584.5" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="16z7BKdAGcPao4t4cJlp-13" edge="1" parent="1" source="16z7BKdAGcPao4t4cJlp-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;strokeWidth=4;shape=taperedArrow;" target="16z7BKdAGcPao4t4cJlp-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16z7BKdAGcPao4t4cJlp-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=middle;align=center;labelPosition=center;verticalLabelPosition=middle;strokeWidth=3;" value="&lt;font style=&quot;font-size: 40px;&quot;&gt;Con Tab. nos movemos por los casilleros y&amp;nbsp; completamos:&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;- Fecha de pago&lt;/font&gt;&lt;span style=&quot;font-size: 40px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="310" width="792" x="1610.5" y="999" as="geometry" />
+        </mxCell>
+        <mxCell id="-AgaXV9BgYnpB3VkcAyx-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=25;" value="&lt;font style=&quot;font-size: 40px;&quot;&gt;&lt;b&gt;FIN&amp;nbsp;&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="151" width="308" x="3696.5" y="1078.5" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
